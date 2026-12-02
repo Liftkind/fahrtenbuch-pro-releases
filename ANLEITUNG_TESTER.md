@@ -157,6 +157,7 @@ Der Beacon ist ein kleiner Bluetooth-Sender, etwa so groß wie eine Münze oder 
 5. In der Liste erscheinen Beacons. Neben jedem steht eine Zahl wie „−45 dBm“. Sie zeigt, wie stark das Signal ist: **je näher an null, desto stärker**. Dein Beacon liegt direkt am Handy. Er ist deshalb der oberste mit dem Zusatz **stärkster**, und seine Zahl liegt nah an null, etwa zwischen −30 und −60. Ihn antippen.
    - Haben alle Beacons eine Zahl wie −70, −80 oder noch weiter weg von null: **keinen antippen**. Dein Beacon ist dann nicht in der Liste. Prüfen, ob er eingeschaltet ist und direkt am Handy liegt, dann **Erneut suchen**.
    - Haben zwei oder mehr Beacons eine Zahl nah an null: Ein fremder Beacon ist zu nah. Weiter weggehen und **Erneut suchen**.
+   - Manche Autos senden selbst ein Bluetooth-Signal, das in der Liste wie ein Beacon aussieht, oft mit einem Namen wie „XPED-…“. Solche Einträge nie antippen, auch wenn dort **stärkster** steht. Dein Beacon ist der Eintrag, der direkt am Handy eine Zahl nah an null hat.
 6. Im Fenster **Beacon zuordnen** dein Fahrzeug wählen und **Zuordnen und koppeln** antippen.
 7. Android fragt, ob die App mit dem Gerät verbunden werden darf: **Zulassen** (oder **Koppeln**).
 8. Es erscheint „Beacon gekoppelt.“. Oben links auf den Pfeil **Zurück** tippen, dann bist du wieder im Assistenten.
