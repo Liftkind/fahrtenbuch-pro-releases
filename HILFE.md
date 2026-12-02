@@ -2,7 +2,7 @@
 
 > **Neu:** Die Hilfe gibt es jetzt übersichtlicher auf unserer Webseite: **https://achimwegner.com/roadscript/hilfe/** Dort findest du auch die [Installationshilfe](https://achimwegner.com/roadscript/installation/) und [häufige Fragen](https://achimwegner.com/roadscript/faq/).
 
-Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie installierst und einrichtest, steht in der [Installationshilfe auf der Webseite](https://achimwegner.com/roadscript/installation/). Fragen, die hier nicht beantwortet werden, gern an **support@achimwegner.com**.
+Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie installierst und einrichtest, steht in der [Installationshilfe auf der Webseite](https://achimwegner.com/roadscript/installation/). Fragen, die hier nicht beantwortet werden, gern an **support@roadscript.de**.
 
 **Inhalt**
 
@@ -171,7 +171,7 @@ Fehlt eine Fahrt, ist sie geteilt, beginnt oder endet sie falsch, oder stürzt d
 
 1. **Mehr → Fehler melden**
 2. Zeitraum wählen, am besten so, dass die betroffene Fahrt drin ist, und kurz beschreiben, was passiert ist.
-3. **Erstellen und senden** antippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@achimwegner.com**, der Bericht hängt als ZIP-Datei an. Du tippst nur noch auf Senden.
+3. **Erstellen und senden** antippen. Hast du mehrere E-Mail-Programme, fragt das Handy, mit welchem du senden willst, zum Beispiel Gmail. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden.
 
 Hast du kein E-Mail-Programm auf dem Handy, nimm **Anders teilen** und schick den Bericht zum Beispiel per Messenger oder speichere ihn. Beide Knöpfe bleiben nach dem Erstellen stehen, falls du es noch einmal versuchen willst.
 

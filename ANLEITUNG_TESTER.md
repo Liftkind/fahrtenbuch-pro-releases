@@ -73,7 +73,7 @@ Spätere Updates meldet die App selbst (siehe Abschnitt 7). Du musst die Seite n
 | „App nicht installiert, da das Paket mit einem vorhandenen Paket in Konflikt steht“ | Eine ältere Testfassung von mir ist noch installiert. Melde dich bei mir, bevor du etwas deinstallierst, damit keine Fahrten verloren gehen. |
 | „Nicht mit deinem Gerät kompatibel“ | Die App braucht Android 13 oder neuer (Einstellungen → Telefoninfo → Softwareinformationen). |
 | Diensthandy oder Arbeitsprofil | Meist sperrt die IT der Firma das Installieren. Das lässt sich nur dort ändern. |
-| Nichts davon hilft | Schreib mir an support@achimwegner.com mit Handymodell und einem Foto oder Bildschirmfoto der Meldung. |
+| Nichts davon hilft | Schreib mir an support@roadscript.de mit Handymodell und einem Foto oder Bildschirmfoto der Meldung. |
 
 ## 2. Erster Start: Fahrtenbuch einrichten
 
@@ -307,11 +307,11 @@ Fehlt eine Fahrt, ist eine Strecke falsch oder stürzt die App ab:
 
 1. **Mehr → Fehler melden** öffnen und auf **Fehler melden …** tippen.
 2. Zeitraum wählen (z. B. „Heute“) und kurz beschreiben, was passiert ist (Datum, Uhrzeit, was du erwartet hast).
-3. Auf **Erstellen und senden** tippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@achimwegner.com**, der Bericht hängt an. Du tippst nur noch auf Senden. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
+3. Auf **Erstellen und senden** tippen. Hast du mehrere E-Mail-Programme, fragt das Handy, mit welchem du senden willst, zum Beispiel Gmail. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
 
 Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du das nicht, schreib es in die Beschreibung.
 
-Fragen und Rückmeldungen jeder Art gern ebenfalls an support@achimwegner.com.
+Fragen und Rückmeldungen jeder Art gern ebenfalls an support@roadscript.de.
 
 ## 10. Bekannte Einschränkungen von Beta 1
 
