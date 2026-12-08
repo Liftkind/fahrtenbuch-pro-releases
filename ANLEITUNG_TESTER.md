@@ -73,7 +73,7 @@ Spätere Updates meldet die App selbst (siehe Abschnitt 7). Du musst die Seite n
 | „App nicht installiert, da das Paket mit einem vorhandenen Paket in Konflikt steht“ | Eine ältere Testfassung von mir ist noch installiert. Melde dich bei mir, bevor du etwas deinstallierst, damit keine Fahrten verloren gehen. |
 | „Nicht mit deinem Gerät kompatibel“ | Die App braucht Android 13 oder neuer (Einstellungen → Telefoninfo → Softwareinformationen). |
 | Diensthandy oder Arbeitsprofil | Meist sperrt die IT der Firma das Installieren. Das lässt sich nur dort ändern. |
-| Nichts davon hilft | Schreib mir an support@achimwegner.com mit Handymodell und einem Foto oder Bildschirmfoto der Meldung. |
+| Nichts davon hilft | Schreib mir an support@roadscript.de mit Handymodell und einem Foto oder Bildschirmfoto der Meldung. |
 
 ## 2. Erster Start: Fahrtenbuch einrichten
 
@@ -242,7 +242,8 @@ Die automatische Sicherung aus dem Assistenten läuft von selbst: einmal am Tag,
 
 1. **Mehr → Datensicherung** öffnen.
 2. Unter **Von Hand sichern** auf **Jetzt sichern** tippen.
-3. Android fragt, wo die Datei hin soll. Oben links auf **☰** tippen und **Google Drive** (oder OneDrive, Dropbox) wählen, wenn es dort steht. Dann **Speichern**.
+3. Android fragt, wo die Datei hin soll. Oben links auf **☰** tippen und **Google Drive** oder **Dropbox** wählen, wenn es dort steht. Dann **Speichern**. OneDrive erscheint dort nicht, weil die OneDrive-App kein Speichern aus anderen Apps zulässt.
+   - In der Cloud liegt die Sicherung beim Anbieter. Damit gibst du deine Fahrten an ihn weiter. Schalte deshalb die Verschlüsselung ein (siehe unten).
    - Steht dort keine Cloud, speichere die Datei in Documents/Fahrtenbuch und schick sie dir danach per Mail an dich selbst.
 
 **Verschlüsseln (empfohlen, wenn die Sicherung in die Cloud geht):**
@@ -291,10 +292,11 @@ Ohne Benachrichtigung prüfen: **Mehr → Über die App → Jetzt prüfen**. Die
 
 ## 8. Im Alltag
 
+- **Handy beim Fahren:** Leg das Handy am besten in eine Halterung oder offen auf eine Ablage, nicht tief in eine Tasche, ins Handschuhfach oder unter den Sitz. Dort hat es oft keinen guten GPS-Empfang. Die Fahrt wird trotzdem erkannt, aber auf der Karte fehlen Stücke (gestrichelte Linie), und die Kilometer können etwas zu kurz sein. Schalte beim Fahren auch den Energiesparmodus des Handys möglichst aus.
 - Nach jeder Fahrt kommt eine Benachrichtigung mit km und Strecke. Tippe „Beruflich“ oder „Privat“, oder öffne die Fahrt zum Ergänzen.
 - Offene Fahrten stehen in der **Prüfliste** (Hinweis auf der Übersicht, „… Einträge prüfen“). Bitte innerhalb weniger Tage einordnen.
 - **Schnell einordnen per Wischen:** In der Fahrtenliste und der Prüfliste eine Fahrt nach rechts wischen = beruflich, nach links = privat. Fehlt danach nichts, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen. Seltene Aktionen wie Stornieren findest du in der Fahrt oben rechts im Menü ⋮.
-- **Tank- und Ladestopps:** Speichere Tankstellen und Ladesäulen, die du öfter nutzt, als Adresse mit dem Typ „Tank- oder Ladestopp“. Eine Pause dort teilt die Fahrt nicht, sie erscheint als Zwischenstopp „Laden“ bzw. „Tanken“. Hast du eine Fahrt doch in zwei Teilen, kannst du sie in der Fahrtenliste zusammenführen.
+- **Tank- und Ladestopps:** Speichere Tankstellen und Ladesäulen, die du öfter nutzt, als Adresse mit dem Typ „Tank- oder Ladestopp“. Eine Pause dort teilt die Fahrt nicht, sie erscheint als Zwischenstopp „Laden“ bzw. „Tanken“. Hast du eine Fahrt doch in zwei Teilen, kannst du sie in der Fahrtenliste zusammenführen. Hält die Fahrt an einem anderen Ort, fragt die Prüfliste „Halt zum Tanken oder Laden?“. Tippe nur dann auf „Ja“, wenn du dort wirklich getankt oder geladen hast. Warst du einkaufen oder bei einem Termin, tippe „Nein, anderer Halt: getrennt lassen“.
 - **Fahrt von Hand:** Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder erkennt die App eine Fahrt nicht, tippe auf der Übersicht oben rechts in der blauen Leiste auf **▶ Start** und bestätige mit **Fahrt starten**. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oben rechts oder mit „Beenden“ in der Benachrichtigung; die App fragt vorher immer nach. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Tachostand:** Einmal im Monat (oder wenn die App erinnert) den Tachostand eintragen: **Mehr → Kilometerabgleich**. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
 - **Berichte:** Unter **Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
@@ -307,11 +309,11 @@ Fehlt eine Fahrt, ist eine Strecke falsch oder stürzt die App ab:
 
 1. **Mehr → Fehler melden** öffnen und auf **Fehler melden …** tippen.
 2. Zeitraum wählen (z. B. „Heute“) und kurz beschreiben, was passiert ist (Datum, Uhrzeit, was du erwartet hast).
-3. Auf **Erstellen und senden** tippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@achimwegner.com**, der Bericht hängt an. Du tippst nur noch auf Senden. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
+3. Auf **Erstellen und senden** tippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@roadscript.de**, der Bericht hängt an. Du tippst nur noch auf Senden. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
 
 Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du das nicht, schreib es in die Beschreibung.
 
-Fragen und Rückmeldungen jeder Art gern ebenfalls an support@achimwegner.com.
+Fragen und Rückmeldungen jeder Art gern ebenfalls an support@roadscript.de.
 
 ## 10. Bekannte Einschränkungen von Beta 1
 

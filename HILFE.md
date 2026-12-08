@@ -2,7 +2,7 @@
 
 > **Neu:** Die Hilfe gibt es jetzt übersichtlicher auf unserer Webseite: **https://achimwegner.com/roadscript/hilfe/** Dort findest du auch die [Installationshilfe](https://achimwegner.com/roadscript/installation/) und [häufige Fragen](https://achimwegner.com/roadscript/faq/).
 
-Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie installierst und einrichtest, steht in der [Installationshilfe auf der Webseite](https://achimwegner.com/roadscript/installation/). Fragen, die hier nicht beantwortet werden, gern an **support@achimwegner.com**.
+Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie installierst und einrichtest, steht in der [Installationshilfe auf der Webseite](https://achimwegner.com/roadscript/installation/). Fragen, die hier nicht beantwortet werden, gern an **support@roadscript.de**.
 
 **Inhalt**
 
@@ -43,9 +43,13 @@ Die App prüft stündlich und meldet jeden Hinweis nur einmal. Ist alles wieder 
 
 **Samsung-Handys** beenden Apps im Hintergrund besonders gern. Trag die App unter **Einstellungen → Akku → Hintergrundnutzungslimits → Nie in den Standby-Modus versetzte Apps** ein und stell unter **Einstellungen → Apps → RoadScript → Akku** „Nicht eingeschränkt“ ein. Die Bezeichnungen weichen je nach One-UI-Version leicht ab.
 
+**Wo das Handy beim Fahren liegt:** Für eine genaue Strecke braucht das Handy Empfang von den GPS-Satelliten. Am besten klappt das in einer Halterung an der Scheibe oder offen auf einer Ablage. Tief in einer Hand- oder Jackentasche, im Handschuhfach oder unter dem Sitz ist der Empfang oft schlecht. Die Fahrt erkennt die App trotzdem, aber auf der Karte fehlen dann Stücke der Strecke (gestrichelte Linie „GPS-Lücke“), und die Kilometer können etwas zu kurz sein. Auch der **Energiesparmodus** des Handys kann GPS einschränken, wenn der Bildschirm aus ist. Schalte ihn beim Fahren möglichst aus.
+
 **Beacon tauschen oder neu kalibrieren:** unter **Mehr → Beacon**.
 
 **Fremde Beacons mit gleicher Kennung:** Viele günstige Beacons kommen mit derselben Werkskennung. Damit der Beacon im Auto neben dir keine Fahrt startet, merkt sich die App beim Zuordnen die Bluetooth-Adresse deines Beacons und zählt ab dann nur ihn. Die Suche unter **Mehr → Beacon** zeigt deshalb zu jedem Beacon auch die Adresse. Sind mehrere mit gleicher Kennung in der Nähe, nimm den stärksten oder leg die anderen weg.
+
+**Beacon wechselt seine Kennung:** Manche Beacons ändern ihre Kennung von selbst, etwa mit der Temperatur. Das ist kein Fehler. Die App erkennt deinen Beacon an seiner Bluetooth-Adresse, auch mit neuer Kennung. In der Suche steht er deshalb nur einmal, mit der Kennung, die er gerade sendet.
 
 ## 3. Fahrten einordnen
 
@@ -81,7 +85,7 @@ Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt
 Ob ein Stopp die Fahrt teilt, entscheidet die App nur über dein **Adressbuch**. Vom Auto oder aus dem Internet erfährt sie nicht, dass geladen oder getankt wird.
 
 - **Gespeicherter Tank- oder Ladestopp** (Adresse mit dem Typ „Tank- oder Ladestopp“): Die Fahrt wird nur angehalten. Geht es innerhalb der Pause weiter (Laden Standard 90 Minuten, Tanken kürzer), bleibt es eine Fahrt mit Zwischenstopp „Laden“ oder „Tanken“.
-- **Unbekannter Ort:** Nach 5 Minuten Stillstand endet die Fahrt, die Weiterfahrt ist eine neue Fahrt. Gehst du an einer unbekannten Tankstelle in den Shop, kann die Fahrt schon nach etwa 3 Minuten enden, weil das Handy den Beacon nicht mehr sieht. Kilometer und Orte stimmen trotzdem. Die Prüfliste schlägt vor, beide Teile zusammenzuführen und den Ort als Tank- oder Ladestopp zu speichern. Danach kennt die App ihn.
+- **Unbekannter Ort:** Nach 5 Minuten Stillstand endet die Fahrt, die Weiterfahrt ist eine neue Fahrt. Gehst du an einer unbekannten Tankstelle in den Shop, kann die Fahrt schon nach etwa 3 Minuten enden, weil das Handy den Beacon nicht mehr sieht. Kilometer und Orte stimmen trotzdem. Die Prüfliste fragt dann „Halt zum Tanken oder Laden?“. Hast du getankt oder geladen, führe beide Teile zusammen und speichere den Ort auf Wunsch als Tank- oder Ladestopp; danach kennt die App ihn. Warst du einkaufen, bei einem Termin oder zu Besuch, tippe „Nein, anderer Halt: getrennt lassen“. Dann bleiben es zwei Fahrten, und das ist richtig so.
 - **Tipp:** Häufig genutzte Ladesäulen und Tankstellen gleich vor Ort unter **Mehr → Adressen** mit „Aktuelle Position“ speichern.
 
 ## 6. Tachoabgleich und Verteilen
@@ -111,6 +115,7 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 ## 8. Karte
 
 - In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte. Antippen öffnet sie groß, mit zwei Fingern zoomst du.
+- Eine graue, gestrichelte Linie heißt „GPS-Lücke“: Dort hatte das Handy keinen guten GPS-Empfang, und die App verbindet die Punkte davor und danach mit einer geraden Linie. Wo das Handy beim Fahren am besten liegt, steht in Abschnitt 2.
 - Das Kartensymbol im Reiter **Fahrten** zeigt alle Fahrten eines Monats.
 - Das Kartensymbol unter **Mehr → Adressen** zeigt deine Adressen mit ihrem Radius. Langes Drücken auf die Karte legt eine neue Adresse an.
 - Die Karte kommt von OpenStreetMap. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Abschalten unter **Mehr → Einstellungen → Kartenkacheln laden**; dann zeigt die Karte Strecken und Adressen auf neutralem Hintergrund.
@@ -119,8 +124,10 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 
 Alle Daten liegen nur auf deinem Handy. Geht es verloren, sind sie ohne Sicherung weg.
 
-- **Automatische Sicherung:** **Mehr → Datensicherung → Automatische Sicherung → Ordner wählen.** Am besten ein Ordner in Google Drive, OneDrive oder auf einer SD-Karte. Die App sichert dann täglich und behält die letzten 14 Sicherungen (einstellbar). Gab es 7 Tage keine Sicherung oder schlägt sie fehl, meldet sie sich.
+- **Automatische Sicherung:** **Mehr → Datensicherung → Automatische Sicherung → Ordner wählen.** Am besten ein Ordner in Google Drive, in Dropbox oder auf einer SD-Karte. Die App sichert dann täglich und behält die letzten 14 Sicherungen (einstellbar). Gab es 7 Tage keine Sicherung oder schlägt sie fehl, meldet sie sich.
 - **Von Hand sichern** legt jederzeit zusätzlich eine Sicherung an.
+- **Cloud:** Getestet mit **Google Drive** und **Dropbox** auf Samsung-Handys mit Android 15. Du brauchst die App des Dienstes und ein Konto dort. In Google Drive lässt sich „Meine Ablage“ selbst nicht wählen; leg darin einen Ordner an, zum Beispiel „Fahrtenbuch“. **OneDrive** lässt kein Speichern aus anderen Apps zu; eine Sicherung aus OneDrive wiederherstellen geht.
+- **Was du dabei weitergibst:** Liegt der Ordner in einer Cloud, lädt die App des Anbieters jede Sicherung auf seine Server. Damit gibst du deine Fahrten mit Orten, Namen und Kilometern an diesen Anbieter weiter, und es gelten seine Bedingungen. Das Hochladen macht die App des Anbieters, nicht das Fahrtenbuch. Schalte deshalb die Verschlüsselung ein: Dann kann der Anbieter den Inhalt nicht lesen.
 - **Verschlüsseln:** Schalter **Sicherungen verschlüsseln**, Passwort zweimal eingeben. Die Dateien enden dann auf `.fbsich`. Ohne das Passwort lässt sich eine verschlüsselte Sicherung nicht wiederherstellen. Niemand kann es zurücksetzen.
 - **Wiederherstellen:** **Mehr → Datensicherung → Wiederherstellen** und die Datei (`.zip` oder `.fbsich`) wählen.
 
@@ -171,7 +178,7 @@ Fehlt eine Fahrt, ist sie geteilt, beginnt oder endet sie falsch, oder stürzt d
 
 1. **Mehr → Fehler melden**
 2. Zeitraum wählen, am besten so, dass die betroffene Fahrt drin ist, und kurz beschreiben, was passiert ist.
-3. **Erstellen und senden** antippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@achimwegner.com**, der Bericht hängt als ZIP-Datei an. Du tippst nur noch auf Senden.
+3. **Erstellen und senden** antippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Du tippst nur noch auf Senden.
 
 Hast du kein E-Mail-Programm auf dem Handy, nimm **Anders teilen** und schick den Bericht zum Beispiel per Messenger oder speichere ihn. Beide Knöpfe bleiben nach dem Erstellen stehen, falls du es noch einmal versuchen willst.
 

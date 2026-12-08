@@ -1,13 +1,13 @@
 # Datenschutzerklärung für RoadScript Fahrtenbuch
 
-Stand: 27.11.2026
+Stand: 07.12.2026
 
 ## 1. Verantwortlicher
 
 Achim Wegner
 St. Leon-Rot, Deutschland
 
-E-Mail: support@achimwegner.com
+E-Mail: support@roadscript.de
 
 ## 2. Das Wichtigste in Kürze
 
@@ -62,9 +62,9 @@ Rechtsgrundlage für diese Übertragungen ist Art. 6 Abs. 1 lit. f DSGVO. Das be
 
 ## 6. Fehlerberichte und E-Mails an mich
 
-Einen Fehlerbericht erstellst du selbst unter Mehr → Fehler melden. Er enthält Gerät, App-Version, Einstellungen und Protokoll der Fahrterkennung, deine Beschreibung und die Diagnose-Aufzeichnungen des gewählten Zeitraums. Orte sind standardmäßig unkenntlich gemacht (die GPS-Punkte werden an einen anderen Ort verschoben). Das Fahrtenbuch selbst, Adressen, Namen und Kennzeichen sind nicht enthalten. Die App verschickt den Bericht nicht selbst: Sie öffnet dein E-Mail-Programm mit einer fertigen Mail an support@achimwegner.com, oder du gibst den Bericht über das Teilen-Menü weiter. Gesendet wird nur, wenn du es dort bestätigst.
+Einen Fehlerbericht erstellst du selbst unter Mehr → Fehler melden. Er enthält Gerät, App-Version, Einstellungen und Protokoll der Fahrterkennung, deine Beschreibung und die Diagnose-Aufzeichnungen des gewählten Zeitraums. Orte sind standardmäßig unkenntlich gemacht (die GPS-Punkte werden an einen anderen Ort verschoben). Das Fahrtenbuch selbst, Adressen, Namen und Kennzeichen sind nicht enthalten. Die App verschickt den Bericht nicht selbst: Sie öffnet dein E-Mail-Programm mit einer fertigen Mail an support@roadscript.de, oder du gibst den Bericht über das Teilen-Menü weiter. Gesendet wird nur, wenn du es dort bestätigst.
 
-Schickst du mir einen Fehlerbericht oder schreibst du mir an support@achimwegner.com, verarbeite ich den Inhalt und deine E-Mail-Adresse, um den Fehler zu finden und dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien App und an der Beantwortung deiner Anfrage).
+Schickst du mir einen Fehlerbericht oder schreibst du mir an support@roadscript.de, verarbeite ich den Inhalt und deine E-Mail-Adresse, um den Fehler zu finden und dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien App und an der Beantwortung deiner Anfrage).
 
 **Auswertung mit KI:** Zur Fehlersuche werte ich Fehlerberichte mit dem KI-Assistenten Claude aus. Anbieter ist für Nutzer in der EU die Anthropic Ireland, Limited (Irland); Anthropic verarbeitet die Inhalte nach seiner eigenen Datenschutzerklärung und auch auf Servern in den USA. Für Übermittlungen in Länder ohne Angemessenheitsbeschluss nutzt Anthropic nach eigener Angabe EU-Standardvertragsklauseln. Die Verwendung meiner Eingaben zum Training der KI-Modelle habe ich ausgeschaltet; laut Anthropic werden Inhalte dann nur noch genutzt, wenn eine Unterhaltung für eine Sicherheitsprüfung markiert wird. Wenn du nicht möchtest, dass dein Bericht mit KI ausgewertet wird, schreib das einfach in die Beschreibung; dann sehe ich ihn mir nur selbst an.
 Datenschutzhinweise: [Anthropic](https://www.anthropic.com/legal/privacy)
@@ -81,7 +81,7 @@ Die Daten bleiben auf deinem Gerät, bis du sie entfernst oder die App deinstall
 
 ## 9. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Die Daten in der App verwaltest du selbst. Für Fehlerberichte und E-Mails, die du mir geschickt hast, schreib an support@achimwegner.com. Für Daten bei den in Abschnitt 5 und 6 genannten Anbietern wende dich an diese.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Die Daten in der App verwaltest du selbst. Für Fehlerberichte und E-Mails, die du mir geschickt hast, schreib an support@roadscript.de. Für Daten bei den in Abschnitt 5 und 6 genannten Anbietern wende dich an diese.
 
 Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel in dem Land, in dem du wohnst. Für mich zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, [www.baden-wuerttemberg.datenschutz.de](https://www.baden-wuerttemberg.datenschutz.de).
 
