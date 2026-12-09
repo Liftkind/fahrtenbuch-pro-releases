@@ -23,7 +23,7 @@ Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie install
 
 ## 1. Erste Schritte
 
-Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach führt dich ein Assistent in sechs Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung und das Einschalten der Erkennung. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
+Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach führt dich ein Assistent in sieben Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung, das Einschalten der Erkennung und eine kurze Probefahrt. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
 
 Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst und fragt nach jeder Fahrt per Benachrichtigung, ob sie beruflich oder privat war.
 
@@ -47,7 +47,13 @@ Die App prüft stündlich und meldet jeden Hinweis nur einmal. Ist alles wieder 
 
 **Beacon tauschen oder neu kalibrieren:** unter **Mehr → Beacon**.
 
-**Fremde Beacons mit gleicher Kennung:** Viele günstige Beacons kommen mit derselben Werkskennung. Damit der Beacon im Auto neben dir keine Fahrt startet, merkt sich die App beim Zuordnen die Bluetooth-Adresse deines Beacons und zählt ab dann nur ihn. Die Suche unter **Mehr → Beacon** zeigt deshalb zu jedem Beacon auch die Adresse. Sind mehrere mit gleicher Kennung in der Nähe, nimm den stärksten oder leg die anderen weg.
+**Kalibrierung warnt „Im Haus war der Beacon stärker als im Auto“:** Dann liegt der Beacon vermutlich nicht im Auto, oder es ist der falsche zugeordnet. Tippe **Beacon neu suchen** und such ihn mit dem Handy direkt am Beacon im Auto.
+
+**Probefahrt:** Nach dem Zuordnen eines Beacons zeigt der Statusbalken „Probefahrt ausstehend“, bis die App eine Fahrt selbst erkannt hat. Fahr einfach ein paar Minuten, danach steht die Fahrt in der Prüfliste. Startest du vorher eine Fahrt von Hand, fragt die App nach dem Beenden, ob der Beacon im Auto lag.
+
+**Mitteilung „Beacon nicht dabei?“:** Die App hat bemerkt, dass du losgefahren bist, dein Beacon aber zurückblieb, etwa weil er im Haus liegt oder der Beacon eines anderen Autos zugeordnet ist. Sie legt dann keine Fahrt an. Tippe auf die Mitteilung, um den Beacon zu prüfen, und starte die Fahrt bei Bedarf in der Übersicht von Hand. Die Mitteilung kommt höchstens einmal am Tag.
+
+**Fremde Beacons mit gleicher Kennung:** Viele günstige Beacons kommen mit derselben Werkskennung. Damit der Beacon im Auto neben dir keine Fahrt startet, merkt sich die App beim Zuordnen die Bluetooth-Adresse deines Beacons und zählt ab dann nur ihn. Die Suche unter **Mehr → Beacon** zeigt deshalb zu jedem Beacon auch die Adresse. Sind mehrere Beacons in der Nähe, sagt die Suche dir das. Halte das Handy direkt an deinen Beacon und tippe nur auf ihn; andere Autos mit Beacon sollten mindestens 20 m entfernt sein. Ist das Signal des angetippten Beacons dafür zu schwach (unter −65 dBm), fragt die App nach.
 
 **Beacon wechselt seine Kennung:** Manche Beacons ändern ihre Kennung von selbst, etwa mit der Temperatur. Das ist kein Fehler. Die App erkennt deinen Beacon an seiner Bluetooth-Adresse, auch mit neuer Kennung. In der Suche steht er deshalb nur einmal, mit der Kennung, die er gerade sendet.
 
@@ -109,6 +115,8 @@ Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfa
 **Mehrere Fahrzeuge:** Hast du mehr als ein Fahrzeug, etwa nach einem Fahrzeugwechsel, bietet das Feld **Fahrzeug** auch **Alle Fahrzeuge**. Dann entsteht ein Bericht über alle Autos im Zeitraum. Das Deckblatt zeigt eine Tabelle der Fahrzeuge mit Gesamtsumme. Danach kommt jedes Fahrzeug mit seinen Fahrten und seiner eigenen Kilometerkette, die Nummern laufen durch. Fahrzeuge ohne Fahrt im Zeitraum fehlen. In Excel und CSV stehen die Fahrten Fahrzeug für Fahrzeug untereinander. Die **Statistiken** zeigen zuerst das Fahrzeug, das gerade gewählt ist. Die Auswahl **Alle** zeigt alle Fahrzeuge zusammen und zusätzlich die Kilometer je Fahrzeug.
 
 **Fahrzeug wechseln:** Oben in der Übersicht, im Reiter Fahrten und im Kilometerabgleich steht das gewählte Fahrzeug. Bei mehreren Fahrzeugen tippst du auf den Namen mit dem kleinen Pfeil und wählst ein anderes. Die Wahl gilt dann überall in der App. Auf die automatische Erkennung hat sie keinen Einfluss: Welches Auto fährt, erkennt die App am Beacon.
+
+**Aufstellung (nur Fahrten):** Ganz oben auf der Export-Seite wählst du, was entstehen soll. Standard ist **Fahrtenbuch (vollständig)**. Mit **Aufstellung (nur Fahrten)** bekommst du eine kurze Liste, etwa um einem Kunden Dienstfahrten abzurechnen. Je Fahrt stehen dort Datum, Uhrzeit, von wo nach wo, Reisezweck und Geschäftspartner, Kilometer und Betrag, darunter die Summe. Stornierte Fahrten, Korrekturen, Kilometerstände und das Änderungsprotokoll fehlen. Die Aufstellung gibt es als PDF und Excel. **Nur beruflich** ist vorgewählt, du kannst die Auswahl aber ändern. Die Aufstellung ist **kein Fahrtenbuch für das Finanzamt**, darum steht unten auf jeder Seite „Auszug aus dem Fahrtenbuch“. Für die Steuer gilt nur das vollständige Fahrtenbuch.
 
 Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn über das Teilen-Menü weiter, zum Beispiel an deine Steuerberatung.
 
