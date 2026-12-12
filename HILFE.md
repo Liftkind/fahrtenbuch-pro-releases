@@ -51,7 +51,12 @@ Die App prüft stündlich und meldet jeden Hinweis nur einmal. Ist alles wieder 
 
 **Probefahrt:** Nach dem Zuordnen eines Beacons zeigt der Statusbalken „Probefahrt ausstehend“, bis die App eine Fahrt selbst erkannt hat. Fahr einfach ein paar Minuten, danach steht die Fahrt in der Prüfliste. Startest du vorher eine Fahrt von Hand, fragt die App nach dem Beenden, ob der Beacon im Auto lag.
 
-**Mitteilung „Beacon nicht dabei?“:** Die App hat bemerkt, dass du losgefahren bist, dein Beacon aber zurückblieb, etwa weil er im Haus liegt oder der Beacon eines anderen Autos zugeordnet ist. Sie legt dann keine Fahrt an. Tippe auf die Mitteilung, um den Beacon zu prüfen, und starte die Fahrt bei Bedarf in der Übersicht von Hand. Die Mitteilung kommt höchstens einmal am Tag.
+**Mitteilung „Beacon nicht dabei?“:** Die App hat bemerkt, dass dein Beacon nicht mitgefahren ist, etwa weil er im Haus liegt oder der Beacon eines anderen Autos zugeordnet ist. Es gibt zwei Fälle:
+
+- **Nach der Fahrt:** Der Beacon war nur beim Losfahren zu sehen und danach mindestens drei Minuten Fahrt nicht mehr. Die Fahrt ist aufgezeichnet.
+- **Beim Losfahren:** Der Beacon verschwindet, noch bevor die Fahrt beginnt. Die App legt keine Fahrt an; starte sie bei Bedarf in der Übersicht von Hand.
+
+Liegt der Beacon so weit weg, dass das Handy ihn gar nicht empfängt, merkt die App nichts von der Fahrt und kann auch nichts melden. Tippe auf die Mitteilung, um den Beacon zu prüfen. Sie kommt höchstens einmal am Tag.
 
 **Fremde Beacons mit gleicher Kennung:** Viele günstige Beacons kommen mit derselben Werkskennung. Damit der Beacon im Auto neben dir keine Fahrt startet, merkt sich die App beim Zuordnen die Bluetooth-Adresse deines Beacons und zählt ab dann nur ihn. Die Suche unter **Mehr → Beacon** zeigt deshalb zu jedem Beacon auch die Adresse. Sind mehrere Beacons in der Nähe, sagt die Suche dir das. Halte das Handy direkt an deinen Beacon und tippe nur auf ihn; andere Autos mit Beacon sollten mindestens 20 m entfernt sein. Ist das Signal des angetippten Beacons dafür zu schwach (unter −65 dBm), fragt die App nach.
 
