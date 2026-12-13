@@ -192,7 +192,7 @@ Fehlt eine Fahrt, ist sie geteilt, beginnt oder endet sie falsch, oder stürzt d
 
 1. **Mehr → Fehler melden**
 2. Zeitraum wählen, am besten so, dass die betroffene Fahrt drin ist, und kurz beschreiben, was passiert ist.
-3. **Erstellen und senden** antippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Du tippst nur noch auf Senden.
+3. **Erstellen und senden** antippen. Hast du mehrere E-Mail-Programme, fragt die App „Mit welchem E-Mail-Programm senden?“. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden. Danach steht auf dem Bildschirm, wie es weitergeht; die Adresse lässt sich dort auch kopieren.
 
 Hast du kein E-Mail-Programm auf dem Handy, nimm **Anders teilen** und schick den Bericht zum Beispiel per Messenger oder speichere ihn. Beide Knöpfe bleiben nach dem Erstellen stehen, falls du es noch einmal versuchen willst.
 

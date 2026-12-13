@@ -309,7 +309,7 @@ Fehlt eine Fahrt, ist eine Strecke falsch oder stürzt die App ab:
 
 1. **Mehr → Fehler melden** öffnen und auf **Fehler melden …** tippen.
 2. Zeitraum wählen (z. B. „Heute“) und kurz beschreiben, was passiert ist (Datum, Uhrzeit, was du erwartet hast).
-3. Auf **Erstellen und senden** tippen. Dein E-Mail-Programm öffnet sich mit einer fertigen Mail an **support@roadscript.de**, der Bericht hängt an. Du tippst nur noch auf Senden. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
+3. Auf **Erstellen und senden** tippen. Hast du mehrere E-Mail-Programme, fragt die App „Mit welchem E-Mail-Programm senden?“. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden. Danach steht auf dem Bildschirm, wie es weitergeht; die Adresse lässt sich dort auch kopieren. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
 
 Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du das nicht, schreib es in die Beschreibung.
 
