@@ -70,6 +70,8 @@ Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe *
 
 **„Mehr“:** Die Einträge sind in Abschnitte gegliedert. Tippe auf eine Überschrift (zum Beispiel „Stammdaten“), um den Abschnitt zu öffnen. Ist eine Sicherung fällig, steht das bei „Daten“.
 
+**Info-Symbol (i):** Auf den Seiten steht nur ein kurzer Satz. Ein Tipp auf das „i“ daneben zeigt die ausführliche Erklärung.
+
 **Per Wischen:** In der Fahrtenliste und in der Prüfliste eine Fahrt nach rechts wischen heißt beruflich, nach links privat. Fehlt danach keine Pflichtangabe, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen.
 
 **Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App in der **Prüfliste**. Du öffnest sie über den Hinweis „… Einträge prüfen“ auf der Übersicht oder oben in der Fahrtenliste. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
