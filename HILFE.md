@@ -103,10 +103,11 @@ Ob ein Stopp die Fahrt teilt, entscheidet die App nur über dein **Adressbuch**.
 
 GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tacho ab:
 
-- Einmal im Monat oder wenn die App erinnert, den Tachostand unter **Mehr → Kilometerabgleich** eintragen.
+- Wenn die App erinnert, den Tachostand unter **Mehr → Kilometerabgleich** eintragen. Sie erinnert standardmäßig einmal pro Woche, das erste Mal schon 2 Tage nach der Einrichtung. Das Intervall stellst du unter **Mehr → Einstellungen** ein.
 - Hast du mehrere Fahrzeuge, tippst du oben auf den Fahrzeugnamen mit dem kleinen Pfeil und wählst das Fahrzeug, dessen Tacho du abliest.
 - Kleine Abweichungen bis 1 % (mindestens 2 km) sind normale Messabweichungen.
 - **Verteilen** rechnet die Abweichung anteilig auf die erkannten Fahrten seit dem letzten Abgleich um. Die Kilometerkette schließt dann lückenlos an den Tacho an.
+- Verteilen geht bis 3 % der Strecke dieser Fahrten, mindestens bis 1 km. Größere Abweichungen deuten auf eine fehlende oder doppelte Fahrt hin. Geht Verteilen gerade nicht, steht der Grund direkt unter der Auswahl.
 - Am Monatsende schließt du den Monat unter **Mehr → Monatsabschluss** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
 
 ## 7. Berichte und Export
