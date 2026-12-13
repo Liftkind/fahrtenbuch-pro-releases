@@ -66,9 +66,11 @@ Liegt der Beacon so weit weg, dass das Handy ihn gar nicht empfängt, merkt die 
 
 Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe **Beruflich** oder **Privat**. Antippen der Benachrichtigung öffnet die Fahrt, dort ergänzt du Reisezweck, Geschäftspartner oder Fahrer.
 
+**Monate:** In der Fahrtenliste ist der laufende Monat aufgeklappt. Tippe auf eine Monatszeile, um den Monat auf- oder zuzuklappen. Hat der neue Monat noch keine Fahrt, ist der letzte Monat mit Fahrten offen.
+
 **Per Wischen:** In der Fahrtenliste und in der Prüfliste eine Fahrt nach rechts wischen heißt beruflich, nach links privat. Fehlt danach keine Pflichtangabe, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen.
 
-**Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App unter **Mehr → Prüfliste**. Auf der Übersicht steht ein Hinweis „… Einträge prüfen“. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
+**Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App in der **Prüfliste**. Du öffnest sie über den Hinweis „… Einträge prüfen“ auf der Übersicht oder oben in der Fahrtenliste. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
 
 **Vorschläge:** Nach jeder Fahrt schlägt die App vor, ob sie beruflich oder privat war und welche Kategorie passt. Ein Vorschlag ist nur ein Vorschlag; bestätigen musst du selbst. Wie der Vorschlag entsteht, steht unten unter „Einordnungsregeln“.
 
@@ -103,12 +105,12 @@ Ob ein Stopp die Fahrt teilt, entscheidet die App nur über dein **Adressbuch**.
 
 GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tacho ab:
 
-- Wenn die App erinnert, den Tachostand unter **Mehr → Kilometerabgleich** eintragen. Sie erinnert standardmäßig einmal pro Woche, das erste Mal schon 2 Tage nach der Einrichtung. Das Intervall stellst du unter **Mehr → Einstellungen** ein.
+- Wenn die App erinnert, den Tachostand im **Kilometerabgleich** eintragen: auf der Übersicht den Kilometerstand antippen oder in der Fahrtenliste oben das Tacho-Symbol. Sie erinnert standardmäßig einmal pro Woche, das erste Mal schon 2 Tage nach der Einrichtung. Das Intervall stellst du unter **Mehr → Einstellungen** ein.
 - Hast du mehrere Fahrzeuge, tippst du oben auf den Fahrzeugnamen mit dem kleinen Pfeil und wählst das Fahrzeug, dessen Tacho du abliest.
 - Kleine Abweichungen bis 1 % (mindestens 2 km) sind normale Messabweichungen.
 - **Verteilen** rechnet die Abweichung anteilig auf die erkannten Fahrten seit dem letzten Abgleich um. Die Kilometerkette schließt dann lückenlos an den Tacho an.
 - Verteilen geht bis 3 % der Strecke dieser Fahrten, mindestens bis 1 km. Größere Abweichungen deuten auf eine fehlende oder doppelte Fahrt hin. Geht Verteilen gerade nicht, steht der Grund direkt unter der Auswahl.
-- Am Monatsende schließt du den Monat unter **Mehr → Monatsabschluss** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
+- Am Monatsende schließt du den Monat im Reiter **Export** unter **Monate abschließen** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
 
 ## 7. Berichte und Export
 
