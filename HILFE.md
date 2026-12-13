@@ -68,6 +68,8 @@ Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe *
 
 **Monate:** In der Fahrtenliste ist der laufende Monat aufgeklappt. Tippe auf eine Monatszeile, um den Monat auf- oder zuzuklappen. Hat der neue Monat noch keine Fahrt, ist der letzte Monat mit Fahrten offen.
 
+**„Mehr“:** Die Einträge sind in Abschnitte gegliedert. Tippe auf eine Überschrift (zum Beispiel „Stammdaten“), um den Abschnitt zu öffnen. Ist eine Sicherung fällig, steht das bei „Daten“.
+
 **Per Wischen:** In der Fahrtenliste und in der Prüfliste eine Fahrt nach rechts wischen heißt beruflich, nach links privat. Fehlt danach keine Pflichtangabe, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen.
 
 **Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App in der **Prüfliste**. Du öffnest sie über den Hinweis „… Einträge prüfen“ auf der Übersicht oder oben in der Fahrtenliste. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
@@ -116,7 +118,7 @@ GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tach
 
 Einen schnellen Überblick gibt der Reiter **Statistiken**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
 
-Im Reiter **Export** erstellst du PDF, Excel (XLSX) und CSV. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Wählbar sind Zeitraum, Fahrzeug, Kategorien und Fahrer. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Pauschalen und Sätze**.
+Im Reiter **Export** erstellst du PDF, Excel (XLSX) und CSV. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Wählbar sind Zeitraum und Fahrzeug, unter **Weitere Optionen** auch Fahrtenart, Kategorien, Fahrer und die Schalter. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Pauschalen und Sätze**.
 
 Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfassung mit Kilometern und Beträgen je Art und die Tachoabgleiche. Danach folgen die Fahrten, nummeriert und nach Monaten mit Monatssumme. Am Ende steht das Änderungsprotokoll: Zu jeder Fahrt (gleiche Nr.) siehst du, wann was geändert wurde, mit dem Wert vorher und nachher. Fahrten mit späteren Änderungen tragen in der Tabelle den Vermerk „nachträglich geändert“. Der Bericht ist A4 hochkant. Fahren mehrere Personen das Auto, steht bei jeder Fahrt ein Kürzel; was es bedeutet, steht auf dem Deckblatt und über der Fahrtentabelle.
 
