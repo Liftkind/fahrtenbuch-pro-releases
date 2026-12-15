@@ -273,9 +273,9 @@ So installierst du ein Update:
 1. Es erscheint die Benachrichtigung **Update auf Version … verfügbar**. Antippen. (Hast du sie weggewischt: **Mehr → Über die App**.)
 2. Auf **Herunterladen und installieren** tippen. Die App legt vorher selbst eine Sicherung an.
 3. **Nur beim ersten Update:** Die App meldet, dass du die Installation einmal erlauben musst. **Installation erlauben** antippen, auf der Einstellungsseite den Schalter **Aus dieser Quelle zulassen** (oder **Erlauben**) einschalten und mit der Zurück-Taste zurück in die App. Dann noch einmal **Herunterladen und installieren**.
-4. Android fragt, ob du die App aktualisieren möchtest: **Aktualisieren**.
+4. Fragt Android, ob du die App aktualisieren möchtest, tippe auf **Aktualisieren**. (Ab Version 0.15.0 entfällt diese Frage meistens.)
 5. Meldet sich **Google Play Protect**, **nicht** auf Ok tippen, sondern auf **Weitere Details** und dann auf die Zeile **Trotzdem installieren** (oder **Ohne Prüfung installieren**).
-6. Die App startet neu. Deine Fahrten bleiben erhalten.
+6. Die App schließt sich kurz. Öffnet sie sich nicht von selbst, tippe auf die Mitteilung **RoadScript ist aktualisiert** oder auf das App-Symbol. Deine Fahrten bleiben erhalten.
 
 Während einer laufenden Fahrt installiert die App nicht. Dann einfach nach der Fahrt.
 

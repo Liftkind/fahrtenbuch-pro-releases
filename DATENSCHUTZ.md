@@ -1,6 +1,6 @@
 # Datenschutzerklärung für RoadScript Fahrtenbuch
 
-Stand: 07.12.2026
+Stand: 15.12.2026
 
 ## 1. Verantwortlicher
 
@@ -41,13 +41,13 @@ Die Daten liegen in einem geschützten Bereich der App, auf den andere Apps nich
 | Start nach dem Einschalten | Die Fahrterkennung nach einem Neustart des Handys wieder aufnehmen. |
 | Ausnahme von der Akku-Optimierung | Verhindern, dass Android die Erkennung im Hintergrund abschaltet. |
 | Internet | Nur für die Funktionen in Abschnitt 5. |
-| Apps installieren (nur GitHub-Fassung) | Ein heruntergeladenes Update installieren. Du bestätigst jede Installation selbst. |
+| Apps installieren (nur GitHub-Fassung) | Ein heruntergeladenes Update installieren. Das geschieht nur, wenn du in der App auf „Herunterladen und installieren“ tippst. |
 
 ## 5. Wann die App Daten an Dritte sendet
 
 Jede Verbindung überträgt technisch bedingt die IP-Adresse deines Geräts an den jeweiligen Anbieter.
 
-**Adressauflösung** (abschaltbar): Um aus GPS-Koordinaten eine lesbare Adresse zu machen, übergibt die App die Koordinaten von Start und Ziel an den Adressdienst von Android (Geocoder). Diesen Dienst stellt das Betriebssystem bereit, auf Geräten mit Google-Diensten ist das Google. Umgekehrt schickt die App die Anschrift einer gespeicherten Adresse ohne Koordinaten an diesen Dienst, um ihre Lage zu ermitteln. Ohne Adressauflösung zeigt die App Koordinaten, und du kannst die Adresse von Hand eintragen.
+**Adressauflösung** (abschaltbar): Um aus GPS-Koordinaten eine lesbare Adresse zu machen, übergibt die App die Koordinaten von Start und Ziel an den Adressdienst von Android (Geocoder). Diesen Dienst stellt das Betriebssystem bereit, auf Geräten mit Google-Diensten ist das Google. Umgekehrt schickt die App die Anschrift einer gespeicherten Adresse ohne Koordinaten an diesen Dienst, um ihre Lage zu ermitteln. Tippst du im Fahrtformular auf „Online suchen“, schickt sie den Text, den du in das Feld eingegeben hast; beim Tippen selbst wird nichts gesendet. Ohne Adressauflösung zeigt die App Koordinaten, und du kannst die Adresse von Hand eintragen.
 Datenschutzhinweise: [Google](https://policies.google.com/privacy)
 
 **Kartenansicht** (abschaltbar unter „Kartenkacheln laden“): Für den Kartenhintergrund lädt die App Kartenkacheln vom Kachelserver der OpenStreetMap Foundation (Großbritannien). Dabei erfährt der Server deine IP-Adresse und welchen Kartenausschnitt du ansiehst, nicht aber deine Fahrten, Routen oder Adressen; die zeichnet die App selbst auf die Karte. Angesehene Kacheln speichert die App bis zu 100 MB auf dem Gerät. Ausgeschaltet zeigt die Karte Routen und Adressen auf neutralem Hintergrund, ohne Netzzugriff.

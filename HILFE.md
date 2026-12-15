@@ -35,6 +35,8 @@ Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst
 
 **Große rote Karte:** Ist Bluetooth oder der Standort im Handy ausgeschaltet, kann die App keine Fahrten erkennen. Dann steht auf der Übersicht eine rote Karte. Tippe auf **Einschalten** und schalte Bluetooth oder den Standort ein. Danach verschwindet die Karte von selbst.
 
+Die rote Karte erscheint auch, wenn die Fahrterkennung selbst ausgeschaltet ist. Dann trägt die App keine Fahrten automatisch ein. Ein Tipp auf **Einschalten** genügt.
+
 **Beacon-Warnung:** Auf der Übersicht und als Benachrichtigung „Beacon prüfen“ meldet die App drei Dinge:
 
 - *Die Batterie des Beacons ist schwach:* Der Beacon meldet weniger als 20 % Batterie. Wechsle sie bald. Nicht jeder Beacon meldet seinen Batteriestand; dann gibt es diese Warnung nicht.
@@ -98,6 +100,9 @@ Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt
 
 - **Jetzt fahren:** Auf der Übersicht oben rechts in der blauen Leiste **▶ Start** antippen und mit **Fahrt starten** bestätigen. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oder mit „Beenden“ in der Benachrichtigung. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Nachtragen:** Eine vergessene Fahrt trägst du im Reiter **Fahrten** mit **Fahrt erfassen** ein. Zeigt der Tachoabgleich fehlende Kilometer, bietet die App dort direkt „Fahrt nachtragen“ an.
+- **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet. Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
+- **Auswahl über das Ortssymbol:** Ein Tipp auf das Symbol im Feld zeigt oben **Aktuelle Position** und darunter alle deine Adressen von A bis Z.
+- **Gefahrene Kilometer:** Bist du die Strecke schon einmal gefahren, auch in Gegenrichtung, trägt die App die Kilometer von selbst ein. Darunter steht, von welcher Fahrt sie stammen. Bei einem Umweg änderst du den Wert. Bei einer neuen Strecke trägst du die Kilometer selbst ein, zum Beispiel aus deiner Karten-App.
 
 ## 5. Laden und Tanken unterwegs
 
@@ -153,7 +158,7 @@ Alle Daten liegen nur auf deinem Handy. Geht es verloren, sind sie ohne Sicherun
 - **Verschlüsseln:** Schalter **Sicherungen verschlüsseln**, Passwort zweimal eingeben. Die Dateien enden dann auf `.fbsich`. Ohne das Passwort lässt sich eine verschlüsselte Sicherung nicht wiederherstellen. Niemand kann es zurücksetzen.
 - **Wiederherstellen:** **Mehr → Datensicherung → Wiederherstellen** und die Datei (`.zip` oder `.fbsich`) wählen.
 
-Vor jedem Update legt die App automatisch eine Sicherung an.
+Vor jedem Update legt die App automatisch eine Sicherung an. Beim Update schließt sich die App kurz. Die Mitteilung **RoadScript ist aktualisiert** sagt dir, wann sie fertig ist.
 
 ## 10. Neues Fahrtenbuch beginnen
 
@@ -217,6 +222,8 @@ Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du da
 **Warum kann ich eine Fahrt nicht löschen?** Ein ordnungsgemäßes Fahrtenbuch darf keine Einträge verlieren. Falsche Fahrten stornierst du; sie bleiben sichtbar markiert und zählen nicht mit.
 
 **Die Kilometer weichen vom Tacho ab.** Das ist normal, GPS misst etwas anders als der Tacho. Trag regelmäßig den Tachostand ein und nutze **Verteilen** (Abschnitt 6).
+
+**Was heißt „Beginn unsicher“?** Die App hat die Fahrt vermutlich zu spät bemerkt, der Anfang fehlt dann. Öffne die Fahrt und prüfe Abfahrt, Startort und Kilometer.
 
 **Eine Fahrt fehlt.** Sieh im Statusbalken nach, ob die Erkennung grün ist. Trag die Fahrt nach (Abschnitt 4) und melde den Fehler am selben Tag (Abschnitt 13).
 
