@@ -33,13 +33,15 @@ Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst
 
 **Statusbalken:** Oben auf der Übersicht zeigt ein schmaler Balken zwei Leuchten, eine für die Erkennung und eine für den Beacon. Grün heißt alles in Ordnung. Rot nennt kurz den Grund, etwa „Bluetooth aus“ oder „Standort nicht immer erlaubt“. Antippen führt direkt dorthin, wo du es behebst. Genauere Angaben stehen unter **Mehr → Diagnose**.
 
+**Große rote Karte:** Ist Bluetooth oder der Standort im Handy ausgeschaltet, kann die App keine Fahrten erkennen. Dann steht auf der Übersicht eine rote Karte. Tippe auf **Einschalten** und schalte Bluetooth oder den Standort ein. Danach verschwindet die Karte von selbst.
+
 **Beacon-Warnung:** Auf der Übersicht und als Benachrichtigung „Beacon prüfen“ meldet die App drei Dinge:
 
 - *Die Batterie des Beacons ist schwach:* Der Beacon meldet weniger als 20 % Batterie. Wechsle sie bald. Nicht jeder Beacon meldet seinen Batteriestand; dann gibt es diese Warnung nicht.
-- *Seit mehr als 3 Tagen nicht gesehen:* Das Handy hat den Beacon 3 Tage lang nicht empfangen. Vielleicht bist du nicht gefahren, der Beacon liegt nicht mehr im Auto oder seine Batterie ist leer. Bist du in der Zeit gefahren, fehlen diese Fahrten vermutlich. Dann bitte einen Fehler melden (Abschnitt 13).
+- *Seit mehr als 3 Tagen nicht gesehen:* Das Handy hat den Beacon 3 Tage lang nicht empfangen. Auf der Übersicht steht dann zum Beispiel „Beacon fehlt seit 6 Tagen“. Vielleicht bist du nicht gefahren, der Beacon liegt nicht mehr im Auto oder seine Batterie ist leer. Bist du in der Zeit gefahren, fehlen diese Fahrten vermutlich. Dann bitte einen Fehler melden (Abschnitt 13).
 - *Beacon mit anderer Adresse:* In der Nähe sendet ein Beacon deine Kennung, aber mit einer anderen Bluetooth-Adresse, und dein eigener war seit über einem Tag nicht zu sehen. Meist hat dein Beacon nach einem Batteriewechsel eine neue Adresse bekommen. Such ihn unter **Mehr → Beacon** neu und ordne ihn zu.
 
-Die App prüft stündlich und meldet jeden Hinweis nur einmal. Ist alles wieder in Ordnung, verschwindet die Benachrichtigung von selbst.
+Die App prüft stündlich. Fehlt der Beacon, erinnert sie dich alle 3 Tage daran, bis das Handy ihn wieder sieht. Die anderen Hinweise meldet sie nur einmal. Ist die Erkennung ausgeschaltet, sucht sie den Beacon nicht und warnt auch nicht. Ist alles wieder in Ordnung, verschwindet die Benachrichtigung von selbst.
 
 **Samsung-Handys** beenden Apps im Hintergrund besonders gern. Trag die App unter **Einstellungen → Akku → Hintergrundnutzungslimits → Nie in den Standby-Modus versetzte Apps** ein und stell unter **Einstellungen → Apps → RoadScript → Akku** „Nicht eingeschränkt“ ein. Die Bezeichnungen weichen je nach One-UI-Version leicht ab.
 
