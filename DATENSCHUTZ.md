@@ -1,6 +1,6 @@
 # Datenschutzerklärung für RoadScript Fahrtenbuch
 
-Stand: 15.12.2026
+Stand: 16.12.2026
 
 ## 1. Verantwortlicher
 
@@ -13,7 +13,7 @@ E-Mail: support@roadscript.de
 
 Die App speichert alle Fahrten und Einstellungen nur auf deinem Gerät. Es gibt kein Konto, keinen Server des Entwicklers, keine Werbung und keine Analyse- oder Tracking-Dienste. Ich bekomme deine Daten nur zu sehen, wenn du mir selbst einen Fehlerbericht oder eine E-Mail schickst (Abschnitt 6).
 
-Ins Internet geht die App nur für drei Funktionen, und jede davon lässt sich in den Einstellungen abschalten: Adressauflösung, Kartenansicht und Update-Prüfung (Abschnitt 5).
+Ins Internet geht die App nur für drei Funktionen: Adressen über Google ermitteln, Kartenhintergrund laden und nach Updates suchen (Abschnitt 5). Die App fragt dich beim Einrichten auf der Seite „Was darf ins Internet?“. Adressen und Kartenhintergrund sind ausgeschaltet, bis du sie einschaltest. Die Update-Prüfung ist eingeschaltet und lässt sich abschalten. Ändern kannst du alles jederzeit unter Mehr → Daten → Einstellungen.
 
 ## 3. Welche Daten die App auf deinem Gerät speichert
 
@@ -23,7 +23,7 @@ Ins Internet geht die App nur für drei Funktionen, und jede davon lässt sich i
 - Änderungsprotokoll mit altem und neuem Wert jeder Änderung
 - Einstellungen, zum Beispiel die Kennung deines Beacons, dein Kilometersatz und die Angaben für das Deckblatt der Berichte
 - Diagnose-Aufzeichnungen (Beacon-Signalstärke, GPS-Punkte, Zustandswechsel), eine Datei pro Tag. In der Testphase ist die Aufzeichnung standardmäßig an. Du schaltest sie unter Mehr → Diagnose ab („Signale aufzeichnen“). Die App löscht sie nach der eingestellten Frist (7 bis 90 Tage, Standard 30).
-- Zwischengespeicherte Kartenkacheln (bis zu 100 MB), siehe Abschnitt 5.
+- Zwischengespeicherter Kartenhintergrund (bis zu 100 MB), nur wenn du ihn eingeschaltet hast, siehe Abschnitt 5.
 
 Die Daten liegen in einem geschützten Bereich der App, auf den andere Apps nicht zugreifen. Die automatische Android-Sicherung in die Google-Cloud ist abgeschaltet.
 
@@ -47,18 +47,18 @@ Die Daten liegen in einem geschützten Bereich der App, auf den andere Apps nich
 
 Jede Verbindung überträgt technisch bedingt die IP-Adresse deines Geräts an den jeweiligen Anbieter.
 
-**Adressauflösung** (abschaltbar): Um aus GPS-Koordinaten eine lesbare Adresse zu machen, übergibt die App die Koordinaten von Start und Ziel an den Adressdienst von Android (Geocoder). Diesen Dienst stellt das Betriebssystem bereit, auf Geräten mit Google-Diensten ist das Google. Umgekehrt schickt die App die Anschrift einer gespeicherten Adresse ohne Koordinaten an diesen Dienst, um ihre Lage zu ermitteln. Tippst du im Fahrtformular auf „Online suchen“, schickt sie den Text, den du in das Feld eingegeben hast; beim Tippen selbst wird nichts gesendet. Ohne Adressauflösung zeigt die App Koordinaten, und du kannst die Adresse von Hand eintragen.
+**Adressen über Google ermitteln** (aus, bis du es einschaltest): Um aus GPS-Koordinaten eine lesbare Adresse zu machen, übergibt die App die Koordinaten von Start und Ziel an den Adressdienst von Android (Geocoder). Diesen Dienst stellt das Betriebssystem bereit, auf Geräten mit Google-Diensten ist das Google. Umgekehrt schickt die App die Anschrift einer gespeicherten Adresse ohne Koordinaten an diesen Dienst, um ihre Lage zu ermitteln. Tippst du im Fahrtformular auf „Online suchen“, schickt sie den Text, den du in das Feld eingegeben hast; beim Tippen selbst wird nichts gesendet. Ausgeschaltet wird nichts davon gesendet. Orte aus deinem Adressbuch erkennt die App trotzdem; bei unbekannten Orten zeigt sie Koordinaten, und du kannst die Adresse von Hand eintragen.
 Datenschutzhinweise: [Google](https://policies.google.com/privacy)
 
-**Kartenansicht** (abschaltbar unter „Kartenkacheln laden“): Für den Kartenhintergrund lädt die App Kartenkacheln vom Kachelserver der OpenStreetMap Foundation (Großbritannien). Dabei erfährt der Server deine IP-Adresse und welchen Kartenausschnitt du ansiehst, nicht aber deine Fahrten, Routen oder Adressen; die zeichnet die App selbst auf die Karte. Angesehene Kacheln speichert die App bis zu 100 MB auf dem Gerät. Ausgeschaltet zeigt die Karte Routen und Adressen auf neutralem Hintergrund, ohne Netzzugriff.
+**Kartenhintergrund laden** (aus, bis du es einschaltest): Für den Kartenhintergrund lädt die App Kartenkacheln vom Kachelserver der OpenStreetMap Foundation (Großbritannien). Dabei erfährt der Server deine IP-Adresse und welchen Kartenausschnitt du ansiehst, nicht aber deine Fahrten, Routen oder Adressen; die zeichnet die App selbst auf die Karte. Angesehene Kacheln speichert die App bis zu 100 MB auf dem Gerät. Ausgeschaltet zeigt die Karte Routen und Adressen auf neutralem Hintergrund, ohne Netzzugriff.
 Datenschutzhinweise: [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy)
 
-**Update-Prüfung** (nur in der Fassung von GitHub, abschaltbar): Höchstens einmal am Tag fragt die App bei GitHub (GitHub Inc., USA) nach, ob es eine neue Version gibt. Dabei werden keine Nutzerdaten übertragen, nur die üblichen Verbindungsdaten.
+**Nach Updates suchen** (nur in der Fassung von GitHub, eingeschaltet, abschaltbar): Höchstens einmal am Tag fragt die App bei GitHub (GitHub Inc., USA) nach, ob es eine neue Version gibt. Dabei werden keine Nutzerdaten übertragen, nur die üblichen Verbindungsdaten.
 Datenschutzhinweise: [GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement)
 
 **Standortdienste von Google:** Für die Standortbestimmung nutzt die App die Standortdienste von Google Play. Ob und wie Google dabei Daten verarbeitet, hängt von deinen Android-Einstellungen ab (zum Beispiel „Google-Standortgenauigkeit“). Die App selbst sendet dabei keine Daten an Google.
 
-Rechtsgrundlage für diese Übertragungen ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht darin, die jeweilige Funktion bereitzustellen.
+**Rechtsgrundlage:** Adressen und Kartenhintergrund nutzt die App nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du gibst sie, indem du den Schalter einschaltest, und widerrufst sie, indem du ihn wieder ausschaltest (Mehr → Daten → Einstellungen). Ab dann sendet die App nichts mehr; was vorher übertragen wurde, bleibt davon unberührt. Die Update-Prüfung beruht auf Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht darin, dass Fehlerkorrekturen und Sicherheitsupdates bei dir ankommen. Du kannst ihr jederzeit widersprechen, indem du sie ausschaltest.
 
 ## 6. Fehlerberichte und E-Mails an mich
 
@@ -66,7 +66,9 @@ Einen Fehlerbericht erstellst du selbst unter Mehr → Fehler melden. Er enthäl
 
 Schickst du mir einen Fehlerbericht oder schreibst du mir an support@roadscript.de, verarbeite ich den Inhalt und deine E-Mail-Adresse, um den Fehler zu finden und dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien App und an der Beantwortung deiner Anfrage).
 
-**Auswertung mit KI:** Zur Fehlersuche werte ich Fehlerberichte mit dem KI-Assistenten Claude aus. Anbieter ist für Nutzer in der EU die Anthropic Ireland, Limited (Irland); Anthropic verarbeitet die Inhalte nach seiner eigenen Datenschutzerklärung und auch auf Servern in den USA. Für Übermittlungen in Länder ohne Angemessenheitsbeschluss nutzt Anthropic nach eigener Angabe EU-Standardvertragsklauseln. Die Verwendung meiner Eingaben zum Training der KI-Modelle habe ich ausgeschaltet; laut Anthropic werden Inhalte dann nur noch genutzt, wenn eine Unterhaltung für eine Sicherheitsprüfung markiert wird. Wenn du nicht möchtest, dass dein Bericht mit KI ausgewertet wird, schreib das einfach in die Beschreibung; dann sehe ich ihn mir nur selbst an.
+**Auswertung mit KI (nur mit deiner Einwilligung):** Beim Erstellen des Fehlerberichts gibt es das Kästchen „Auswertung mit KI erlauben“. Es ist anfangs leer. Nur wenn du es ankreuzt, darf ich den Bericht mit dem KI-Assistenten Claude auswerten. Ohne Haken lese ich ihn nur selbst. Deine Wahl steht im Dateinamen und im Bericht. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Widerrufen kannst du sie jederzeit mit einer Mail an support@roadscript.de; dann nutze ich für deinen Bericht ab sofort keine KI mehr. Berichte aus Version 0.15.0 und älter haben das Kästchen noch nicht; dort frage ich dich, bevor ich KI nutze.
+
+Das passiert, wenn du zustimmst: Anbieter ist für Nutzer in der EU die Anthropic Ireland, Limited (Irland); Anthropic verarbeitet die Inhalte nach seiner eigenen Datenschutzerklärung und auch auf Servern in den USA. Für Übermittlungen in Länder ohne Angemessenheitsbeschluss nutzt Anthropic nach eigener Angabe EU-Standardvertragsklauseln. Die Verwendung meiner Eingaben zum Training der KI-Modelle habe ich ausgeschaltet; laut Anthropic werden Inhalte dann nur noch genutzt, wenn eine Unterhaltung für eine Sicherheitsprüfung markiert wird.
 Datenschutzhinweise: [Anthropic](https://www.anthropic.com/legal/privacy)
 
 **Speicherdauer:** Ich lösche Fehlerberichte, sobald der Fehler geklärt ist, spätestens 6 Monate nach Eingang. E-Mails lösche ich, wenn die Anfrage erledigt ist und keine gesetzliche Pflicht zur Aufbewahrung besteht.
@@ -81,7 +83,7 @@ Die Daten bleiben auf deinem Gerät, bis du sie entfernst oder die App deinstall
 
 ## 9. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Die Daten in der App verwaltest du selbst. Für Fehlerberichte und E-Mails, die du mir geschickt hast, schreib an support@roadscript.de. Für Daten bei den in Abschnitt 5 und 6 genannten Anbietern wende dich an diese.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Eine Einwilligung kannst du jederzeit widerrufen (Abschnitt 5 und 6). Die Daten in der App verwaltest du selbst. Für Fehlerberichte und E-Mails, die du mir geschickt hast, schreib an support@roadscript.de. Für Daten bei den in Abschnitt 5 und 6 genannten Anbietern wende dich an diese.
 
 Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel in dem Land, in dem du wohnst. Für mich zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, [www.baden-wuerttemberg.datenschutz.de](https://www.baden-wuerttemberg.datenschutz.de).
 

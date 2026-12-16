@@ -23,7 +23,7 @@ Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie install
 
 ## 1. Erste Schritte
 
-Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach führt dich ein Assistent in sieben Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung, das Einschalten der Erkennung und eine kurze Probefahrt. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
+Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach fragt die App auf der Seite **Was darf ins Internet?**, welche Funktionen das Internet nutzen dürfen (siehe Abschnitt 14). Dann führt dich ein Assistent in sieben Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung, das Einschalten der Erkennung und eine kurze Probefahrt. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
 
 Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst und fragt nach jeder Fahrt per Benachrichtigung, ob sie beruflich oder privat war.
 
@@ -100,8 +100,9 @@ Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt
 
 - **Jetzt fahren:** Auf der Übersicht oben rechts in der blauen Leiste **▶ Start** antippen und mit **Fahrt starten** bestätigen. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oder mit „Beenden“ in der Benachrichtigung. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Nachtragen:** Eine vergessene Fahrt trägst du im Reiter **Fahrten** mit **Fahrt erfassen** ein. Zeigt der Tachoabgleich fehlende Kilometer, bietet die App dort direkt „Fahrt nachtragen“ an.
-- **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet. Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
+- **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet, und **Adressen über Google ermitteln** muss eingeschaltet sein (**Mehr → Daten → Einstellungen**). Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
 - **Auswahl über das Ortssymbol:** Ein Tipp auf das Symbol im Feld zeigt oben **Aktuelle Position** und darunter alle deine Adressen von A bis Z.
+- **Auch in anderen Adressfeldern:** Legst du unter **Mehr → Adressen** eine neue Adresse an, zeigt die App beim Tippen, ob es sie schon gibt. Ein Tipp öffnet die vorhandene. Bei Wohn- und Firmenanschrift unter **Mehr → Angaben für Berichte** übernimmt ein Tipp die Anschrift.
 - **Gefahrene Kilometer:** Bist du die Strecke schon einmal gefahren, auch in Gegenrichtung, trägt die App die Kilometer von selbst ein. Darunter steht, von welcher Fahrt sie stammen. Bei einem Umweg änderst du den Wert. Bei einer neuen Strecke trägst du die Kilometer selbst ein, zum Beispiel aus deiner Karten-App.
 
 ## 5. Laden und Tanken unterwegs
@@ -145,7 +146,7 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 - Eine graue, gestrichelte Linie heißt „GPS-Lücke“: Dort hatte das Handy keinen guten GPS-Empfang, und die App verbindet die Punkte davor und danach mit einer geraden Linie. Wo das Handy beim Fahren am besten liegt, steht in Abschnitt 2.
 - Das Kartensymbol im Reiter **Fahrten** zeigt alle Fahrten eines Monats.
 - Das Kartensymbol unter **Mehr → Adressen** zeigt deine Adressen mit ihrem Radius. Langes Drücken auf die Karte legt eine neue Adresse an.
-- Die Karte kommt von OpenStreetMap. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Abschalten unter **Mehr → Einstellungen → Kartenkacheln laden**; dann zeigt die Karte Strecken und Adressen auf neutralem Hintergrund.
+- Der Kartenhintergrund kommt von OpenStreetMap und ist aus, bis du ihn einschaltest. Ohne ihn siehst du deine Strecken auf grauem Hintergrund. Einschalten: auf der großen Karte auf **Kartenhintergrund ist aus** tippen und **Einschalten** wählen, oder unter **Mehr → Daten → Einstellungen → Kartenhintergrund laden**. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast.
 
 ## 9. Datensicherung und Verschlüsselung
 
@@ -211,11 +212,17 @@ Hast du kein E-Mail-Programm auf dem Handy, nimm **Anders teilen** und schick de
 
 Am besten am selben Tag melden. Der Bericht enthält Gerät, App-Version, Einstellungen, das Protokoll der Erkennung und die Signalaufzeichnungen des Zeitraums. Das Fahrtenbuch selbst, Adressen, Namen und Kennzeichen sind nicht enthalten. Orte sind standardmäßig unkenntlich gemacht; Strecken und Geschwindigkeiten bleiben gleich, der Fehler lässt sich also trotzdem nachvollziehen.
 
-Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du das nicht, schreib es in die Beschreibung. Mehr dazu in der [Datenschutzerklärung](DATENSCHUTZ.md), Abschnitt 6.
+**Auswertung mit KI erlauben:** Kreuzt du das Kästchen an, darf ich den Bericht mit einer KI auswerten (Claude von Anthropic). Damit finde ich Fehler meist schneller. Ohne Haken lese ich den Bericht nur selbst. Mehr dazu in der [Datenschutzerklärung](DATENSCHUTZ.md), Abschnitt 6.
 
 ## 14. Häufige Fragen
 
-**Braucht die App Internet?** Nein. Ins Internet geht sie nur für die Adressauflösung, die Kartenkacheln und die Update-Prüfung. Adressauflösung und Kartenkacheln schaltest du unter **Mehr → Einstellungen** ab, die Update-Prüfung unter **Mehr → Über die App**. Deine Fahrten verlassen das Handy nie von selbst.
+**Braucht die App Internet?** Nein. Nur drei Funktionen nutzen das Internet. Was davon erlaubt ist, bestimmst du unter **Mehr → Daten → Einstellungen**, Abschnitt **Was darf ins Internet?**:
+
+- **Adressen über Google ermitteln** (anfangs aus): Die App trägt Straße und Ort von Start und Ziel selbst ein. Google bekommt dafür die Koordinaten. Ausgeschaltet erkennt die App nur Orte aus deinem Adressbuch; sonst stehen Koordinaten da, und du trägst die Adresse selbst ein.
+- **Kartenhintergrund laden** (anfangs aus): OpenStreetMap sieht deine IP-Adresse und den Kartenausschnitt, nicht deine Fahrten.
+- **Nach Updates suchen** (anfangs an): Die App fragt einmal am Tag bei GitHub nach einer neuen Version.
+
+**Nach einem Update stehen plötzlich Koordinaten statt Adressen da, oder die Karte ist grau. Warum?** Seit dieser Version sind beide Funktionen aus, bis du sie erlaubst. Die App fragt dich einmal danach. Schalte sie unter **Mehr → Daten → Einstellungen** ein, dann ergänzt die App fehlende Adressen bei Fahrten, die du noch prüfen musst.
 
 **Kostet die App Akku?** Wenig. Zwischen den Fahrten wartet sie, bis Android den Beacon meldet. GPS läuft nur während einer Fahrt.
 

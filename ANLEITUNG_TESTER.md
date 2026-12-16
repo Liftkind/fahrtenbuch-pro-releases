@@ -90,6 +90,11 @@ Beim ersten Öffnen erscheint die Seite **Fahrtenbuch einrichten**. Plane dafür
    - **Fahrzeugmodus:** **Privat** für dein eigenes Auto, mit dem du auch beruflich fährst. **Firma** für einen Firmenwagen mit Fahrtenbuch. Im Zweifel **Privat**.
    - **Kilometersatz** und **Gültig ab:** sind schon vorausgefüllt. Lass sie so, wenn du nichts anderes weißt.
 5. Ganz unten auf **Einrichtung abschließen** tippen.
+6. Es erscheint die Seite **Was darf ins Internet?** mit drei Schaltern. Die App funktioniert auch, wenn alles aus ist.
+   - **Adressen über Google ermitteln:** Eingeschaltet trägt die App Straße und Ort deiner Fahrten selbst ein. Google bekommt dafür Start und Ziel. Ausgeschaltet trägst du Adressen selbst ein, außer sie stehen in deinem Adressbuch.
+   - **Kartenhintergrund laden:** Eingeschaltet siehst du deine Strecken auf einer richtigen Karte, ausgeschaltet auf grauem Hintergrund.
+   - **Nach Updates suchen:** Bitte während des Tests eingeschaltet lassen.
+   - Dann auf **Weiter** tippen. Ändern kannst du alles später unter **Mehr → Daten → Einstellungen**.
 
 Alles außer dem Kilometerstand zu Beginn kannst du später unter **Mehr** ändern.
 
@@ -100,6 +105,8 @@ Hast du den Assistenten aus Versehen verlassen: Du findest ihn wieder unter **Me
 ## 3. Assistent Schritt 1: Berechtigungen
 
 Damit die App Fahrten selbst erkennt, muss Android ihr vier Dinge erlauben. Auf der Seite stehen dafür vier Knöpfe untereinander. Tipp sie **von oben nach unten** an. Nach jedem Knopf erscheint eine Frage von Android:
+
+Über dem Knopf für den Standort steht in einem farbigen Kasten, wofür die App ihn braucht. Lies ihn kurz.
 
 1. **Standort (genau) erlauben** antippen. Android fragt, ob die App den Standort verwenden darf.
    - Falls zwei Bilder **Genau** und **Ungefähr** zu sehen sind: **Genau** antippen.
@@ -301,7 +308,7 @@ Ohne Benachrichtigung prüfen: **Mehr → Über die App → Jetzt prüfen**. Die
 - **Tachostand:** Wenn die App erinnert (normalerweise einmal pro Woche), den Tachostand eintragen: auf der **Übersicht** den Kilometerstand antippen. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
 - **Menü „Mehr“:** Die Punkte stecken in Abschnitten. Tippe zuerst auf die Überschrift (z. B. **Daten** für die Datensicherung), dann erscheint der Menüpunkt.
 - **Berichte:** Unter **Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
-- **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Die Karte kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Abschalten: **Mehr → Einstellungen → Kartenkacheln laden**.
+- **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Der Kartenhintergrund kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Ist die Karte grau, ist er ausgeschaltet. Einschalten: **Mehr → Daten → Einstellungen → Kartenhintergrund laden**.
 - Fahrten werden nie gelöscht, sondern storniert. Das ist für ein ordnungsgemäßes Fahrtenbuch nötig.
 
 ## 9. Fehler melden
@@ -312,7 +319,7 @@ Fehlt eine Fahrt, ist eine Strecke falsch oder stürzt die App ab:
 2. Zeitraum wählen (z. B. „Heute“) und kurz beschreiben, was passiert ist (Datum, Uhrzeit, was du erwartet hast).
 3. Auf **Erstellen und senden** tippen. Hast du mehrere E-Mail-Programme, fragt die App „Mit welchem E-Mail-Programm senden?“. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden. Danach steht auf dem Bildschirm, wie es weitergeht; die Adresse lässt sich dort auch kopieren. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
 
-Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Ich werte Berichte auch mit einer KI aus (Claude von Anthropic). Möchtest du das nicht, schreib es in die Beschreibung.
+Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Kreuzt du **Auswertung mit KI erlauben** an, darf ich den Bericht mit einer KI auswerten (Claude von Anthropic). Damit finde ich Fehler meist schneller. Ohne Haken lese ich ihn nur selbst.
 
 Fragen und Rückmeldungen jeder Art gern ebenfalls an support@roadscript.de.
 
