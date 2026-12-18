@@ -1,6 +1,6 @@
 # Datenschutzerklärung für RoadScript Fahrtenbuch
 
-Stand: 16.12.2026
+Stand: 18.12.2026
 
 ## 1. Verantwortlicher
 
@@ -13,7 +13,7 @@ E-Mail: support@roadscript.de
 
 Die App speichert alle Fahrten und Einstellungen nur auf deinem Gerät. Es gibt kein Konto, keinen Server des Entwicklers, keine Werbung und keine Analyse- oder Tracking-Dienste. Ich bekomme deine Daten nur zu sehen, wenn du mir selbst einen Fehlerbericht oder eine E-Mail schickst (Abschnitt 6).
 
-Ins Internet geht die App nur für drei Funktionen: Adressen über Google ermitteln, Kartenhintergrund laden und nach Updates suchen (Abschnitt 5). Die App fragt dich beim Einrichten auf der Seite „Was darf ins Internet?“. Adressen und Kartenhintergrund sind ausgeschaltet, bis du sie einschaltest. Die Update-Prüfung ist eingeschaltet und lässt sich abschalten. Ändern kannst du alles jederzeit unter Mehr → Daten → Einstellungen.
+Ins Internet geht die App nur für drei Funktionen: Adressen über Google ermitteln, Kartenhintergrund laden und nach Updates suchen (Abschnitt 5). Die App fragt dich beim Einrichten auf der Seite „Was darf ins Internet?“. Adressen und Kartenhintergrund sind ausgeschaltet, bis du sie einschaltest. Die Update-Prüfung ist eingeschaltet und lässt sich abschalten. Ändern kannst du alles jederzeit unter Mehr → Einstellungen → Allgemein.
 
 ## 3. Welche Daten die App auf deinem Gerät speichert
 
@@ -40,6 +40,7 @@ Die Daten liegen in einem geschützten Bereich der App, auf den andere Apps nich
 | Vordergrunddienst | Die Aufzeichnung läuft sichtbar mit Benachrichtigung, damit Android sie nicht beendet. |
 | Start nach dem Einschalten | Die Fahrterkennung nach einem Neustart des Handys wieder aufnehmen. |
 | Ausnahme von der Akku-Optimierung | Verhindern, dass Android die Erkennung im Hintergrund abschaltet. |
+| Fingerabdruck und Gesicht | Nur wenn du die App-Sperre einschaltest: Android fragt nach Fingerabdruck, Gesicht oder der PIN deines Handys und meldet der App nur, ob das Entsperren geklappt hat. Die App sieht und speichert keine Fingerabdrücke, Gesichtsdaten oder PINs. |
 | Internet | Nur für die Funktionen in Abschnitt 5. |
 | Apps installieren (nur GitHub-Fassung) | Ein heruntergeladenes Update installieren. Das geschieht nur, wenn du in der App auf „Herunterladen und installieren“ tippst. |
 
@@ -58,7 +59,7 @@ Datenschutzhinweise: [GitHub](https://docs.github.com/de/site-policy/privacy-pol
 
 **Standortdienste von Google:** Für die Standortbestimmung nutzt die App die Standortdienste von Google Play. Ob und wie Google dabei Daten verarbeitet, hängt von deinen Android-Einstellungen ab (zum Beispiel „Google-Standortgenauigkeit“). Die App selbst sendet dabei keine Daten an Google.
 
-**Rechtsgrundlage:** Adressen und Kartenhintergrund nutzt die App nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du gibst sie, indem du den Schalter einschaltest, und widerrufst sie, indem du ihn wieder ausschaltest (Mehr → Daten → Einstellungen). Ab dann sendet die App nichts mehr; was vorher übertragen wurde, bleibt davon unberührt. Die Update-Prüfung beruht auf Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht darin, dass Fehlerkorrekturen und Sicherheitsupdates bei dir ankommen. Du kannst ihr jederzeit widersprechen, indem du sie ausschaltest.
+**Rechtsgrundlage:** Adressen und Kartenhintergrund nutzt die App nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du gibst sie, indem du den Schalter einschaltest, und widerrufst sie, indem du ihn wieder ausschaltest (Mehr → Einstellungen → Allgemein). Ab dann sendet die App nichts mehr; was vorher übertragen wurde, bleibt davon unberührt. Die Update-Prüfung beruht auf Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht darin, dass Fehlerkorrekturen und Sicherheitsupdates bei dir ankommen. Du kannst ihr jederzeit widersprechen, indem du sie ausschaltest.
 
 ## 6. Fehlerberichte und E-Mails an mich
 
