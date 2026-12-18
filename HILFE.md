@@ -72,13 +72,15 @@ Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe *
 
 **Monate:** In der Fahrtenliste ist der laufende Monat aufgeklappt. Tippe auf eine Monatszeile, um den Monat auf- oder zuzuklappen. Hat der neue Monat noch keine Fahrt, ist der letzte Monat mit Fahrten offen.
 
-**„Mehr“:** Die Einträge sind in Abschnitte gegliedert. Tippe auf eine Überschrift (zum Beispiel „Stammdaten“), um den Abschnitt zu öffnen. Ist eine Sicherung fällig, steht das bei „Daten“.
+**„Mehr“:** Die Einträge sind in Abschnitte gegliedert. Tippe auf eine Überschrift (zum Beispiel „Stammdaten“), um den Abschnitt zu öffnen. Ist eine Sicherung fällig, steht das bei „Einstellungen“.
 
 **Info-Symbol (i):** Auf den Seiten steht nur ein kurzer Satz. Ein Tipp auf das „i“ daneben zeigt die ausführliche Erklärung.
 
 **Per Wischen:** In der Fahrtenliste und in der Prüfliste eine Fahrt nach rechts wischen heißt beruflich, nach links privat. Fehlt danach keine Pflichtangabe, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen.
 
 **Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App in der **Prüfliste**. Du öffnest sie über den Hinweis „… Einträge prüfen“ auf der Übersicht oder oben in der Fahrtenliste. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
+
+**Frist von 7 Tagen (Modus „Firma“):** Beim elektronischen Fahrtenbuch akzeptiert die Finanzverwaltung, wenn Fahrttyp, Reisezweck und Geschäftspartner bis 7 Tage nach der Fahrt eingetragen sind. Fehlt danach noch etwas, kennzeichnet die App die Fahrt als „verspätet ergänzt“. Damit du das nicht verpasst, kommt am Abend vorher eine Mitteilung „Morgen letzter Tag zum Eintragen“. Abschalten kannst du sie unter **Mehr → Einstellungen → Allgemein → Erinnerung vor Ablauf der Frist**.
 
 **Vorschläge:** Nach jeder Fahrt schlägt die App vor, ob sie beruflich oder privat war und welche Kategorie passt. Ein Vorschlag ist nur ein Vorschlag; bestätigen musst du selbst. Wie der Vorschlag entsteht, steht unten unter „Einordnungsregeln“.
 
@@ -100,7 +102,7 @@ Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt
 
 - **Jetzt fahren:** Auf der Übersicht oben rechts in der blauen Leiste **▶ Start** antippen und mit **Fahrt starten** bestätigen. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oder mit „Beenden“ in der Benachrichtigung. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Nachtragen:** Eine vergessene Fahrt trägst du im Reiter **Fahrten** mit **Fahrt erfassen** ein. Zeigt der Tachoabgleich fehlende Kilometer, bietet die App dort direkt „Fahrt nachtragen“ an.
-- **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet, und **Adressen über Google ermitteln** muss eingeschaltet sein (**Mehr → Daten → Einstellungen**). Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
+- **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet, und **Adressen über Google ermitteln** muss eingeschaltet sein (**Mehr → Einstellungen → Allgemein**). Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
 - **Auswahl über das Ortssymbol:** Ein Tipp auf das Symbol im Feld zeigt oben **Aktuelle Position** und darunter alle deine Adressen von A bis Z.
 - **Auch in anderen Adressfeldern:** Legst du unter **Mehr → Adressen** eine neue Adresse an, zeigt die App beim Tippen, ob es sie schon gibt. Ein Tipp öffnet die vorhandene. Bei Wohn- und Firmenanschrift unter **Mehr → Angaben für Berichte** übernimmt ein Tipp die Anschrift.
 - **Gefahrene Kilometer:** Bist du die Strecke schon einmal gefahren, auch in Gegenrichtung, trägt die App die Kilometer von selbst ein. Darunter steht, von welcher Fahrt sie stammen. Bei einem Umweg änderst du den Wert. Bei einer neuen Strecke trägst du die Kilometer selbst ein, zum Beispiel aus deiner Karten-App.
@@ -146,24 +148,24 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 - Eine graue, gestrichelte Linie heißt „GPS-Lücke“: Dort hatte das Handy keinen guten GPS-Empfang, und die App verbindet die Punkte davor und danach mit einer geraden Linie. Wo das Handy beim Fahren am besten liegt, steht in Abschnitt 2.
 - Das Kartensymbol im Reiter **Fahrten** zeigt alle Fahrten eines Monats.
 - Das Kartensymbol unter **Mehr → Adressen** zeigt deine Adressen mit ihrem Radius. Langes Drücken auf die Karte legt eine neue Adresse an.
-- Der Kartenhintergrund kommt von OpenStreetMap und ist aus, bis du ihn einschaltest. Ohne ihn siehst du deine Strecken auf grauem Hintergrund. Einschalten: auf der großen Karte auf **Kartenhintergrund ist aus** tippen und **Einschalten** wählen, oder unter **Mehr → Daten → Einstellungen → Kartenhintergrund laden**. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast.
+- Der Kartenhintergrund kommt von OpenStreetMap und ist aus, bis du ihn einschaltest. Ohne ihn siehst du deine Strecken auf grauem Hintergrund. Einschalten: auf der großen Karte auf **Kartenhintergrund ist aus** tippen und **Einschalten** wählen, oder unter **Mehr → Einstellungen → Allgemein → Kartenhintergrund laden**. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast.
 
 ## 9. Datensicherung und Verschlüsselung
 
 Alle Daten liegen nur auf deinem Handy. Geht es verloren, sind sie ohne Sicherung weg.
 
-- **Automatische Sicherung:** **Mehr → Datensicherung → Automatische Sicherung → Ordner wählen.** Am besten ein Ordner in Google Drive, in Dropbox oder auf einer SD-Karte. Die App sichert dann täglich und behält die letzten 14 Sicherungen (einstellbar). Gab es 7 Tage keine Sicherung oder schlägt sie fehl, meldet sie sich.
+- **Automatische Sicherung:** **Mehr → Einstellungen → Datensicherung → Automatische Sicherung → Ordner wählen.** Am besten ein Ordner in Google Drive, in Dropbox oder auf einer SD-Karte. Die App sichert dann täglich und behält die letzten 14 Sicherungen (einstellbar). Gab es 7 Tage keine Sicherung oder schlägt sie fehl, meldet sie sich.
 - **Von Hand sichern** legt jederzeit zusätzlich eine Sicherung an.
 - **Cloud:** Getestet mit **Google Drive** und **Dropbox** auf Samsung-Handys mit Android 15. Du brauchst die App des Dienstes und ein Konto dort. In Google Drive lässt sich „Meine Ablage“ selbst nicht wählen; leg darin einen Ordner an, zum Beispiel „Fahrtenbuch“. **OneDrive** lässt kein Speichern aus anderen Apps zu; eine Sicherung aus OneDrive wiederherstellen geht.
 - **Was du dabei weitergibst:** Liegt der Ordner in einer Cloud, lädt die App des Anbieters jede Sicherung auf seine Server. Damit gibst du deine Fahrten mit Orten, Namen und Kilometern an diesen Anbieter weiter, und es gelten seine Bedingungen. Das Hochladen macht die App des Anbieters, nicht das Fahrtenbuch. Schalte deshalb die Verschlüsselung ein: Dann kann der Anbieter den Inhalt nicht lesen.
 - **Verschlüsseln:** Schalter **Sicherungen verschlüsseln**, Passwort zweimal eingeben. Die Dateien enden dann auf `.fbsich`. Ohne das Passwort lässt sich eine verschlüsselte Sicherung nicht wiederherstellen. Niemand kann es zurücksetzen.
-- **Wiederherstellen:** **Mehr → Datensicherung → Wiederherstellen** und die Datei (`.zip` oder `.fbsich`) wählen.
+- **Wiederherstellen:** **Mehr → Einstellungen → Datensicherung → Wiederherstellen** und die Datei (`.zip` oder `.fbsich`) wählen.
 
 Vor jedem Update legt die App automatisch eine Sicherung an. Beim Update schließt sich die App kurz. Die Mitteilung **RoadScript ist aktualisiert** sagt dir, wann sie fertig ist.
 
 ## 10. Neues Fahrtenbuch beginnen
 
-Hast du zuerst Probefahrten gemacht und willst jetzt richtig anfangen: **Mehr → Datensicherung → Neues Fahrtenbuch beginnen**.
+Hast du zuerst Probefahrten gemacht und willst jetzt richtig anfangen: **Mehr → Einstellungen → Datensicherung → Neues Fahrtenbuch beginnen**.
 
 - Es entfernt alle Fahrten. Fahrzeuge, Fahrer, Kategorien, Adressen, Einstellungen und Beacon bleiben.
 - Das geht nur, solange noch kein Monat abgeschlossen ist.
@@ -191,7 +193,7 @@ Hast du zuerst Probefahrten gemacht und willst jetzt richtig anfangen: **Mehr �
 
 ## 12. Handy wechseln oder verkaufen
 
-**Neues Handy:** Auf dem alten Handy eine Sicherung anlegen (oder die letzte automatische Sicherung nehmen) und auf dem neuen Handy unter **Mehr → Datensicherung → Wiederherstellen** einspielen. Liegt der Sicherungsordner in der Cloud, findest du die Datei dort direkt. Danach auf dem neuen Handy den Sicherungsordner neu wählen, gegebenenfalls die Verschlüsselung wieder einschalten und den Beacon unter **Mehr → Beacon** neu koppeln.
+**Neues Handy:** Auf dem alten Handy eine Sicherung anlegen (oder die letzte automatische Sicherung nehmen) und auf dem neuen Handy unter **Mehr → Einstellungen → Datensicherung → Wiederherstellen** einspielen. Liegt der Sicherungsordner in der Cloud, findest du die Datei dort direkt. Danach auf dem neuen Handy den Sicherungsordner neu wählen, gegebenenfalls die Verschlüsselung wieder einschalten und den Beacon unter **Mehr → Beacon** neu koppeln.
 
 **Handy verkaufen oder weitergeben:**
 
@@ -216,13 +218,15 @@ Am besten am selben Tag melden. Der Bericht enthält Gerät, App-Version, Einste
 
 ## 14. Häufige Fragen
 
-**Braucht die App Internet?** Nein. Nur drei Funktionen nutzen das Internet. Was davon erlaubt ist, bestimmst du unter **Mehr → Daten → Einstellungen**, Abschnitt **Was darf ins Internet?**:
+**Braucht die App Internet?** Nein. Nur drei Funktionen nutzen das Internet. Was davon erlaubt ist, bestimmst du unter **Mehr → Einstellungen → Allgemein**, Abschnitt **Was darf ins Internet?**:
 
 - **Adressen über Google ermitteln** (anfangs aus): Die App trägt Straße und Ort von Start und Ziel selbst ein. Google bekommt dafür die Koordinaten. Ausgeschaltet erkennt die App nur Orte aus deinem Adressbuch; sonst stehen Koordinaten da, und du trägst die Adresse selbst ein.
 - **Kartenhintergrund laden** (anfangs aus): OpenStreetMap sieht deine IP-Adresse und den Kartenausschnitt, nicht deine Fahrten.
 - **Nach Updates suchen** (anfangs an): Die App fragt einmal am Tag bei GitHub nach einer neuen Version.
 
-**Nach einem Update stehen plötzlich Koordinaten statt Adressen da, oder die Karte ist grau. Warum?** Seit dieser Version sind beide Funktionen aus, bis du sie erlaubst. Die App fragt dich einmal danach. Schalte sie unter **Mehr → Daten → Einstellungen** ein, dann ergänzt die App fehlende Adressen bei Fahrten, die du noch prüfen musst.
+**Nach einem Update stehen plötzlich Koordinaten statt Adressen da, oder die Karte ist grau. Warum?** Seit dieser Version sind beide Funktionen aus, bis du sie erlaubst. Die App fragt dich einmal danach. Schalte sie unter **Mehr → Einstellungen → Allgemein** ein, dann ergänzt die App fehlende Adressen bei Fahrten, die du noch prüfen musst.
+
+**Kann ich die App sperren?** Ja. Schalte unter **Mehr → Einstellungen → Allgemein → App-Sperre** den Schalter **Mit Fingerabdruck oder PIN sichern** ein. Dann fragt die App beim Öffnen und nach 1 Minute im Hintergrund nach Fingerabdruck, Gesicht oder der PIN deines Handys. Dafür braucht dein Handy eine Displaysperre. Die Fahrterkennung und die Knöpfe in den Mitteilungen funktionieren auch ohne Entsperren. Exportierte Dateien und Sicherungen schützt die Sperre nicht; für Sicherungen gibt es die Verschlüsselung (Abschnitt 9).
 
 **Kostet die App Akku?** Wenig. Zwischen den Fahrten wartet sie, bis Android den Beacon meldet. GPS läuft nur während einer Fahrt.
 
