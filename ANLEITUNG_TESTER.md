@@ -94,11 +94,11 @@ Beim ersten Öffnen erscheint die Seite **Fahrtenbuch einrichten**. Plane dafür
    - **Adressen über Google ermitteln:** Eingeschaltet trägt die App Straße und Ort deiner Fahrten selbst ein. Google bekommt dafür Start und Ziel. Ausgeschaltet trägst du Adressen selbst ein, außer sie stehen in deinem Adressbuch.
    - **Kartenhintergrund laden:** Eingeschaltet siehst du deine Strecken auf einer richtigen Karte, ausgeschaltet auf grauem Hintergrund.
    - **Nach Updates suchen:** Bitte während des Tests eingeschaltet lassen.
-   - Dann auf **Weiter** tippen. Ändern kannst du alles später unter **Mehr → Daten → Einstellungen**.
+   - Dann auf **Weiter** tippen. Ändern kannst du alles später unter **Mehr → Einstellungen → Allgemein**.
 
 Alles außer dem Kilometerstand zu Beginn kannst du später unter **Mehr** ändern.
 
-Danach öffnet sich der Assistent **Fahrterkennung einrichten**. Er hat 6 Schritte, oben steht „Schritt 1 von 6“ usw. Unten sind immer drei Knöpfe: **Zurück**, **Überspringen** und **Weiter**. Geh die Schritte der Reihe nach durch, die nächsten Abschnitte erklären jeden davon.
+Danach öffnet sich der Assistent **Fahrterkennung einrichten**. Er hat 7 Schritte, oben steht „Schritt 1 von 7“ usw. Unten sind immer drei Knöpfe: **Zurück**, **Überspringen** und **Weiter**. Geh die Schritte der Reihe nach durch, die nächsten Abschnitte erklären jeden davon.
 
 Hast du den Assistenten aus Versehen verlassen: Du findest ihn wieder unter **Mehr → Beacon** oder über den Hinweis auf der **Übersicht**.
 
@@ -209,13 +209,13 @@ Eine Sicherung im Handyspeicher hilft, wenn die App kaputtgeht, aber nicht, wenn
 
 1. **Standard (empfohlen)** ausgewählt lassen.
 2. **Erkennung jetzt einschalten** antippen.
-3. Zum Schluss zeigt die **Zusammenfassung**, was fertig ist. Steht dort „Alles eingerichtet“, bist du fertig.
-
 Ohne Beacon steht hier „Bitte zuerst einen Beacon einrichten.“. Dann einfach **Überspringen**. Fahrten trägst du dann von Hand ein oder startest sie mit **Start**.
 
-Steht in der Zusammenfassung ein Schritt als offen, kannst du ihn antippen und nachholen.
+### Schritt 7: Probefahrt (mit Beacon, wichtig)
 
-### Nach dem Assistenten: Probefahrt (mit Beacon, wichtig)
+Diese Seite erinnert dich an die Probefahrt. Fahren kannst du später; tippe einfach weiter. Ohne Beacon brauchst du keine Probefahrt.
+
+Zum Schluss zeigt die **Zusammenfassung**, was fertig ist. Steht dort ein Schritt als offen, kannst du ihn antippen und nachholen. Die Probefahrt bleibt offen, bis die App eine Fahrt selbst erkannt hat.
 
 Mach vor dem ersten richtigen Einsatz eine kurze Probefahrt. Nur so siehst du sicher, dass die App deinen Beacon erkennt.
 
@@ -243,11 +243,11 @@ Oben auf der **Übersicht** steht ein schmaler **Statusbalken**. Grün heißt al
 
 ## 6. Datensicherung im Alltag
 
-Die automatische Sicherung aus dem Assistenten läuft von selbst: einmal am Tag, die letzten 14 Sicherungen bleiben liegen, ältere löscht die App. Gab es 7 Tage keine Sicherung oder schlägt sie fehl, zeigt die App einen Hinweis auf der Übersicht. Du findest alles unter **Mehr → Datensicherung**.
+Die automatische Sicherung aus dem Assistenten läuft von selbst: einmal am Tag, die letzten 14 Sicherungen bleiben liegen, ältere löscht die App. Gab es 7 Tage keine Sicherung oder schlägt sie fehl, zeigt die App einen Hinweis auf der Übersicht. Du findest alles unter **Mehr → Einstellungen → Datensicherung**.
 
 **Zusätzlich außerhalb des Handys sichern (empfohlen),** etwa einmal im Monat:
 
-1. **Mehr → Datensicherung** öffnen.
+1. **Mehr → Einstellungen → Datensicherung** öffnen.
 2. Unter **Von Hand sichern** auf **Jetzt sichern** tippen.
 3. Android fragt, wo die Datei hin soll. Oben links auf **☰** tippen und **Google Drive** oder **Dropbox** wählen, wenn es dort steht. Dann **Speichern**. OneDrive erscheint dort nicht, weil die OneDrive-App kein Speichern aus anderen Apps zulässt.
    - In der Cloud liegt die Sicherung beim Anbieter. Damit gibst du deine Fahrten an ihn weiter. Schalte deshalb die Verschlüsselung ein (siehe unten).
@@ -255,7 +255,7 @@ Die automatische Sicherung aus dem Assistenten läuft von selbst: einmal am Tag,
 
 **Verschlüsseln (empfohlen, wenn die Sicherung in die Cloud geht):**
 
-1. **Mehr → Datensicherung → Verschlüsselung**, Schalter **Sicherungen verschlüsseln** einschalten.
+1. **Mehr → Einstellungen → Datensicherung → Verschlüsselung**, Schalter **Sicherungen verschlüsseln** einschalten.
 2. Ein Passwort zweimal eingeben, das Kästchen „Ich habe verstanden …“ antippen und **Einschalten**.
 3. **Schreib das Passwort auf Papier.** Ohne das Passwort lässt sich eine verschlüsselte Sicherung nicht wiederherstellen. Niemand kann es zurücksetzen, auch ich nicht.
 
@@ -264,7 +264,7 @@ Die automatische Sicherung aus dem Assistenten läuft von selbst: einmal am Tag,
 1. App installieren (Abschnitt 1) und öffnen.
    - Die Seite **Fahrtenbuch einrichten** kurz ausfüllen. Die Angaben ersetzt gleich die Sicherung.
    - Im Assistenten Schritt 1 und 2 erledigen (Abschnitte 3 und 4), die übrigen Schritte **überspringen**.
-2. **Mehr → Datensicherung → Wiederherstellen → Sicherung auswählen …**
+2. **Mehr → Einstellungen → Datensicherung → Wiederherstellen → Sicherung auswählen …**
 3. Die Sicherungsdatei suchen und antippen. Sie heißt `fahrtenbuch-…` und endet auf `.zip` oder, wenn verschlüsselt, auf `.fbsich`.
 4. Die App zeigt, was in der Sicherung steckt. Mit **Wiederherstellen** bestätigen. Bei einer verschlüsselten Sicherung fragt sie nach dem Passwort. Danach startet die App neu.
 5. Auf dem neuen Handy danach den Sicherungsordner und gegebenenfalls die Verschlüsselung wieder einschalten.
@@ -306,9 +306,9 @@ Ohne Benachrichtigung prüfen: **Mehr → Über die App → Jetzt prüfen**. Die
 - **Tank- und Ladestopps:** Speichere Tankstellen und Ladesäulen, die du öfter nutzt, als Adresse mit dem Typ „Tank- oder Ladestopp“. Eine Pause dort teilt die Fahrt nicht, sie erscheint als Zwischenstopp „Laden“ bzw. „Tanken“. Hast du eine Fahrt doch in zwei Teilen, kannst du sie in der Fahrtenliste zusammenführen. Hält die Fahrt an einem anderen Ort, fragt die Prüfliste „Halt zum Tanken oder Laden?“. Tippe nur dann auf „Ja“, wenn du dort wirklich getankt oder geladen hast. Warst du einkaufen oder bei einem Termin, tippe „Nein, anderer Halt: getrennt lassen“.
 - **Fahrt von Hand:** Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder erkennt die App eine Fahrt nicht, tippe auf der Übersicht oben rechts in der blauen Leiste auf **▶ Start** und bestätige mit **Fahrt starten**. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oben rechts oder mit „Beenden“ in der Benachrichtigung; die App fragt vorher immer nach. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Tachostand:** Wenn die App erinnert (normalerweise einmal pro Woche), den Tachostand eintragen: auf der **Übersicht** den Kilometerstand antippen. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
-- **Menü „Mehr“:** Die Punkte stecken in Abschnitten. Tippe zuerst auf die Überschrift (z. B. **Daten** für die Datensicherung), dann erscheint der Menüpunkt.
+- **Menü „Mehr“:** Die Punkte stecken in Abschnitten. Tippe zuerst auf die Überschrift (z. B. **Einstellungen** für die Datensicherung), dann erscheint der Menüpunkt.
 - **Berichte:** Unter **Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
-- **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Der Kartenhintergrund kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Ist die Karte grau, ist er ausgeschaltet. Einschalten: **Mehr → Daten → Einstellungen → Kartenhintergrund laden**.
+- **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Der Kartenhintergrund kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Ist die Karte grau, ist er ausgeschaltet. Einschalten: **Mehr → Einstellungen → Allgemein → Kartenhintergrund laden**.
 - Fahrten werden nie gelöscht, sondern storniert. Das ist für ein ordnungsgemäßes Fahrtenbuch nötig.
 
 ## 9. Fehler melden
