@@ -101,11 +101,25 @@ Beispiel für Zeitregeln: „Sa, So, ganzer Tag → privat“ und „Mo–Fr, 07
 Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt nicht erkannt:
 
 - **Jetzt fahren:** Auf der Übersicht oben rechts in der blauen Leiste **▶ Start** antippen und mit **Fahrt starten** bestätigen. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oder mit „Beenden“ in der Benachrichtigung. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
+- **Ohne die App zu öffnen:** mit dem Widget **RoadScript Fahrt** auf dem Startbildschirm oder der Kachel **Fahrt** in den Schnelleinstellungen (Anleitung unten).
 - **Nachtragen:** Eine vergessene Fahrt trägst du im Reiter **Fahrten** mit **Fahrt erfassen** ein. Zeigt der Tachoabgleich fehlende Kilometer, bietet die App dort direkt „Fahrt nachtragen“ an.
 - **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet, und **Adressen über Google ermitteln** muss eingeschaltet sein (**Mehr → Einstellungen → Allgemein**). Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
 - **Auswahl über das Ortssymbol:** Ein Tipp auf das Symbol im Feld zeigt oben **Aktuelle Position** und darunter alle deine Adressen von A bis Z.
 - **Auch in anderen Adressfeldern:** Legst du unter **Mehr → Adressen** eine neue Adresse an, zeigt die App beim Tippen, ob es sie schon gibt. Ein Tipp öffnet die vorhandene. Bei Wohn- und Firmenanschrift unter **Mehr → Angaben für Berichte** übernimmt ein Tipp die Anschrift.
 - **Gefahrene Kilometer:** Bist du die Strecke schon einmal gefahren, auch in Gegenrichtung, trägt die App die Kilometer von selbst ein. Darunter steht, von welcher Fahrt sie stammen. Bei einem Umweg änderst du den Wert. Bei einer neuen Strecke trägst du die Kilometer selbst ein, zum Beispiel aus deiner Karten-App.
+
+### Widget und Kachel
+
+**Widget einrichten:** Auf dem Startbildschirm eine freie Stelle lange drücken, **Widgets** antippen, **RoadScript** suchen und **RoadScript Fahrt** auf den Startbildschirm ziehen. Es ist 3 Felder breit und lässt sich auf 2 Felder verkleinern.
+
+**Kachel einrichten:** Die Schnelleinstellungen ganz herunterziehen, auf den Stift (Bearbeiten) tippen und die Kachel **Fahrt** mit dem RoadScript-Symbol in den oberen Bereich ziehen.
+
+**So funktioniert es:**
+- **Starten:** ein Tipp, die Fahrt beginnt sofort. Die App nimmt das Auto, zu dem der Beacon gehört, oder dein einziges Auto. Hast du mehrere Autos und ist kein Beacon zu sehen, öffnet sich die App, damit du eines auswählst.
+- **Während der Fahrt** zeigt das Widget die Startzeit, die gefahrenen Kilometer und die Dauer, zum Beispiel „12,4 km · 23 min“.
+- **Beenden:** zweimal tippen. Nach dem ersten Tipp steht 5 Sekunden lang „Wirklich beenden?“ da. So beendest du eine Fahrt nicht aus Versehen.
+- **Rote Schrift** zeigt ein Problem, zum Beispiel „Standort nicht erlaubt“ oder „Erkennung aus“. Ein Tipp auf **Öffnen** oder auf das Symbol öffnet die App.
+- Das Widget zeigt keine Orte und funktioniert auch, wenn die App-Sperre eingeschaltet ist.
 
 ## 5. Laden und Tanken unterwegs
 
