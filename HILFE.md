@@ -78,6 +78,12 @@ Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe *
 
 **Per Wischen:** In der Fahrtenliste und in der Prüfliste eine Fahrt nach rechts wischen heißt beruflich, nach links privat. Fehlt danach keine Pflichtangabe, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen.
 
+**Fahrten filtern und gemeinsam einordnen:** Tippe in der Fahrtenliste oben auf das Filtersymbol und wähle Zeitraum, Fahrttyp und Kategorie, zum Beispiel Dezember, **Privat** und **Ohne Kategorie**. Über der Liste stehen dann der Filter, die Anzahl und die Kilometer. Mit **Alle auswählen** markierst du alle Treffer; einzelne kannst du durch Antippen ab- und wieder anwählen. **Einordnen** oben rechts setzt Fahrttyp und Kategorie für alle markierten Fahrten. Nur einzelne Fahrten? Drücke lange auf die erste und tippe die anderen an.
+
+- **Arbeitsweg** im Feld Fahrttyp zeigt alle Fahrten „Wohnung ↔ Arbeit“, mit dem Zeitraum **Jahr** also deine Arbeitswege eines Jahres. Eine Kategorie brauchen sie nicht; deshalb erscheinen sie auch nicht unter **Ohne Kategorie**.
+- Fahrten aus abgeschlossenen Monaten werden angezeigt, lassen sich aber nicht mehr ändern. Ordne sie vor dem Monatsabschluss ein.
+- Der Filter bleibt, bis du **Zurücksetzen** tippst oder die App neu startest.
+
 **Prüfliste:** Fahrten, bei denen etwas fehlt oder unsicher ist, sammelt die App in der **Prüfliste**. Du öffnest sie über den Hinweis „… Einträge prüfen“ auf der Übersicht oder oben in der Fahrtenliste. Ordne Fahrten bitte innerhalb weniger Tage ein; das Finanzamt erwartet ein zeitnah geführtes Fahrtenbuch.
 
 **Frist von 7 Tagen (Modus „Firma“):** Beim elektronischen Fahrtenbuch akzeptiert die Finanzverwaltung, wenn Fahrttyp, Reisezweck und Geschäftspartner bis 7 Tage nach der Fahrt eingetragen sind. Fehlt danach noch etwas, kennzeichnet die App die Fahrt als „verspätet ergänzt“. Damit du das nicht verpasst, kommt am Abend vorher eine Mitteilung „Morgen letzter Tag zum Eintragen“. Abschalten kannst du sie unter **Mehr → Einstellungen → Allgemein → Erinnerung vor Ablauf der Frist**.
