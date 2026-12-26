@@ -1,6 +1,6 @@
 # Datenschutzerklärung für RoadScript Fahrtenbuch
 
-Stand: 18.12.2026
+Stand: 26.12.2026
 
 ## 1. Verantwortlicher
 
@@ -20,6 +20,7 @@ Ins Internet geht die App nur für drei Funktionen: Adressen über Google ermitt
 - Fahrten: Start- und Endzeit, Start- und Zieladresse, Kilometerstände, Strecke als GPS-Punkte, Fahrttyp, Reisezweck, Zwischenstopps
 - Fahrzeuge und Fahrer: Kennzeichen, Bezeichnung, Namen der Fahrer
 - Geschäftspartner und gespeicherte Adressen
+- Belege und Kosten, wenn du sie erfasst: Betrag, Datum, Art, Menge, Notiz und die Fotos oder PDF der Belege. Auf einem Beleg können weitere Angaben stehen, zum Beispiel Name, Ort oder Teile einer Kartennummer. Damit du weniger tippen musst, liest die App Betrag, Datum, Art, Zeitraum und Menge aus dem Foto oder PDF. Das passiert nur auf deinem Gerät, ohne Internet. Den gelesenen Text speichert die App nicht, sondern nur die Werte, die du im Beleg speicherst. Fotos speichert sie verkleinert und ohne Aufnahmeort. Auch das Zuschneiden der Fotos passiert nur auf deinem Gerät. Den Bereich kannst du unter Mehr → Einstellungen → Allgemein abschalten; gespeicherte Belege bleiben dabei erhalten.
 - Änderungsprotokoll mit altem und neuem Wert jeder Änderung
 - Einstellungen, zum Beispiel die Kennung deines Beacons, dein Kilometersatz und die Angaben für das Deckblatt der Berichte
 - Diagnose-Aufzeichnungen (Beacon-Signalstärke, GPS-Punkte, Zustandswechsel), eine Datei pro Tag. In der Testphase ist die Aufzeichnung standardmäßig an. Du schaltest sie unter Mehr → Diagnose ab („Signale aufzeichnen“). Die App löscht sie nach der eingestellten Frist (7 bis 90 Tage, Standard 30).
@@ -41,6 +42,7 @@ Die Daten liegen in einem geschützten Bereich der App, auf den andere Apps nich
 | Start nach dem Einschalten | Die Fahrterkennung nach einem Neustart des Handys wieder aufnehmen. |
 | Ausnahme von der Akku-Optimierung | Verhindern, dass Android die Erkennung im Hintergrund abschaltet. |
 | Fingerabdruck und Gesicht | Nur wenn du die App-Sperre einschaltest: Android fragt nach Fingerabdruck, Gesicht oder der PIN deines Handys und meldet der App nur, ob das Entsperren geklappt hat. Die App sieht und speichert keine Fingerabdrücke, Gesichtsdaten oder PINs. |
+| Kamera | Diese Berechtigung hat die App nicht. Belege fotografierst du mit der Kamera-App deines Handys, sie übergibt nur das eine Foto. |
 | Internet | Nur für die Funktionen in Abschnitt 5. |
 | Apps installieren (nur GitHub-Fassung) | Ein heruntergeladenes Update installieren. Das geschieht nur, wenn du in der App auf „Herunterladen und installieren“ tippst. |
 
@@ -63,7 +65,7 @@ Datenschutzhinweise: [GitHub](https://docs.github.com/de/site-policy/privacy-pol
 
 ## 6. Fehlerberichte und E-Mails an mich
 
-Einen Fehlerbericht erstellst du selbst unter Mehr → Fehler melden. Er enthält Gerät, App-Version, Einstellungen und Protokoll der Fahrterkennung, deine Beschreibung und die Diagnose-Aufzeichnungen des gewählten Zeitraums. Orte sind standardmäßig unkenntlich gemacht (die GPS-Punkte werden an einen anderen Ort verschoben). Das Fahrtenbuch selbst, Adressen, Namen und Kennzeichen sind nicht enthalten. Die App verschickt den Bericht nicht selbst: Sie öffnet dein E-Mail-Programm mit einer fertigen Mail an support@roadscript.de, oder du gibst den Bericht über das Teilen-Menü weiter. Gesendet wird nur, wenn du es dort bestätigst.
+Einen Fehlerbericht erstellst du selbst unter Mehr → Fehler melden. Er enthält Gerät, App-Version, Einstellungen und Protokoll der Fahrterkennung, deine Beschreibung und die Diagnose-Aufzeichnungen des gewählten Zeitraums. Orte sind standardmäßig unkenntlich gemacht (die GPS-Punkte werden an einen anderen Ort verschoben). Das Fahrtenbuch selbst, Belege, Adressen, Namen und Kennzeichen sind nicht enthalten. Die App verschickt den Bericht nicht selbst: Sie öffnet dein E-Mail-Programm mit einer fertigen Mail an support@roadscript.de, oder du gibst den Bericht über das Teilen-Menü weiter. Gesendet wird nur, wenn du es dort bestätigst.
 
 Schickst du mir einen Fehlerbericht oder schreibst du mir an support@roadscript.de, verarbeite ich den Inhalt und deine E-Mail-Adresse, um den Fehler zu finden und dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien App und an der Beantwortung deiner Anfrage).
 
@@ -76,7 +78,7 @@ Datenschutzhinweise: [Anthropic](https://www.anthropic.com/legal/privacy)
 
 ## 7. Sicherung, Export und Weitergabe
 
-Sicherungen und Exporte (PDF, XLSX, CSV, Monatsbeleg) entstehen nur, wenn du sie anlegst oder einrichtest. Sie landen in dem Ordner, den du wählst, oder gehen an die App, die du im Teilen-Menü auswählst. Wählst du einen Cloud-Ordner oder einen Messenger, gelten dort die Bedingungen dieses Anbieters. Sicherungen lassen sich mit einem Passwort verschlüsseln.
+Sicherungen und Exporte (PDF, XLSX, CSV, ZIP, Monatsbeleg) entstehen nur, wenn du sie anlegst oder einrichtest. Sie landen in dem Ordner, den du wählst, oder gehen an die App, die du im Teilen-Menü auswählst. Wählst du einen Cloud-Ordner oder einen Messenger, gelten dort die Bedingungen dieses Anbieters. Sicherungen lassen sich mit einem Passwort verschlüsseln. Sie enthalten auch die Fotos und PDF deiner Belege; für einen Cloud-Ordner empfehle ich deshalb die Verschlüsselung. In einen Export kommen Belegbilder nur, wenn du „ZIP mit Belegbildern“ wählst. Lagerst du Belegdateien aus, liegen sie danach nur noch in der ZIP-Datei an dem Ort, den du wählst. Diese Datei ist nicht verschlüsselt, und neue Sicherungen enthalten die ausgelagerten Belege nicht mehr.
 
 ## 8. Speicherdauer auf deinem Gerät
 

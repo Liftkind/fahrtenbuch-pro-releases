@@ -20,6 +20,7 @@ Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie install
 12. [Handy wechseln oder verkaufen](#12-handy-wechseln-oder-verkaufen)
 13. [Fehler melden](#13-fehler-melden)
 14. [Häufige Fragen](#14-häufige-fragen)
+15. [Belege und Kosten](#15-belege-und-kosten)
 
 ## 1. Erste Schritte
 
@@ -149,13 +150,15 @@ GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tach
 - Kleine Abweichungen bis 1 % (mindestens 2 km) sind normale Messabweichungen.
 - **Verteilen** rechnet die Abweichung anteilig auf die erkannten Fahrten seit dem letzten Abgleich um. Die Kilometerkette schließt dann lückenlos an den Tacho an.
 - Verteilen geht bis 3 % der Strecke dieser Fahrten, mindestens bis 1 km. Größere Abweichungen deuten auf eine fehlende oder doppelte Fahrt hin. Geht Verteilen gerade nicht, steht der Grund direkt unter der Auswahl.
-- Am Monatsende schließt du den Monat im Reiter **Export** unter **Monate abschließen** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
+- Am Monatsende schließt du den Monat unter **Mehr → Export** unter **Monate abschließen** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
 
 ## 7. Berichte und Export
 
-Einen schnellen Überblick gibt der Reiter **Statistiken**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
+Einen schnellen Überblick gibt **Mehr → Statistik**. Statistik und Export findest du unter **Mehr** im ersten Abschnitt **Statistik und Export**; tippe darauf, um ihn aufzuklappen. Oben wechselst du zwischen **Fahrten** und **Kosten**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
 
-Im Reiter **Export** erstellst du PDF, Excel (XLSX) und CSV. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Wählbar sind Zeitraum und Fahrzeug, unter **Weitere Optionen** auch Fahrtenart, Kategorien, Fahrer und die Schalter. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Pauschalen und Sätze**.
+Unter **Vergleich** steht, wie viel du im Zeitraum davor und im Vorjahr gefahren bist. Läuft der Monat noch, vergleicht die App nur bis zum gleichen Tag, also zum Beispiel 1. bis 26. Dezember mit 1. bis 26. November. Weiter unten kannst du die Fahrzeit, die längste Fahrt, die Kilometer je Wochentag und deine häufigsten Ziele aufklappen.
+
+Unter **Mehr → Export** erstellst du PDF, Excel (XLSX) und CSV. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Wählbar sind Zeitraum und Fahrzeug, unter **Weitere Optionen** auch Fahrtenart, Kategorien, Fahrer und die Schalter. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Pauschalen und Sätze**.
 
 Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfassung mit Kilometern und Beträgen je Art und die Tachoabgleiche. Danach folgen die Fahrten, nummeriert und nach Monaten mit Monatssumme. Am Ende steht das Änderungsprotokoll: Zu jeder Fahrt (gleiche Nr.) siehst du, wann was geändert wurde, mit dem Wert vorher und nachher. Den Vermerk „nachträglich geändert“ bekommt eine Fahrt nur, wenn eine schon eingetragene Angabe später anders lautet, etwa Ziel, Zweck oder Kilometer. Das erste Ausfüllen, Bestätigen oder Festschreiben zählt nicht, ebenso wenig alles, was du vor dem Bestätigen korrigierst. Verschiebt eine Korrektur die Kilometerstände der folgenden Fahrten, steht das in einer Zeile wie „Kilometerstand von 4 Fahrten (Nr. 2–5) um +2,0 km verschoben“. Ein Monatsabschluss ist ebenfalls eine Zeile. Wie eine Fahrt entstanden ist, steht in einer Zeile „Erfasst“: etwa „Fahrt · automatisch erkannt · Anschrift ergänzt · bestätigt 18.11.2026 12:10 (+ 2 Tage)“. Ein Storno, ein Tachoabgleich und das Verteilen seiner Differenz sind je eine Zeile. Abfahrt und Ankunft stehen in der Zeitzone der Fahrt. Jeden einzelnen Eintrag mit Prüfsumme findest du in der Protokolldatei (CSV) und im Excel-Blatt. Oben rechts steht auf jeder Seite das RoadScript-Logo. Der Bericht ist A4 hochkant. Fahren mehrere Personen das Auto, steht bei jeder Fahrt ein Kürzel; was es bedeutet, steht auf dem Deckblatt und über der Fahrtentabelle.
 
@@ -169,7 +172,7 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 
 ### Entfernung und Pauschalen
 
-Unter **Statistiken** zeigt der Abschnitt „Für die Steuererklärung“ die Entfernungspauschale für Arbeitswege und die Familienheimfahrten (nur Deutschland). Die App rechnet dafür nicht mit den gefahrenen Kilometern, sondern mit der Entfernung, die du bei der Adresse einträgst. Arbeitswege zählen einmal je Arbeitstag, Familienheimfahrten einmal je Woche.
+Unter **Mehr → Statistik** zeigt der Abschnitt „Für die Steuererklärung“ die Entfernungspauschale für Arbeitswege und die Familienheimfahrten (nur Deutschland). Die App rechnet dafür nicht mit den gefahrenen Kilometern, sondern mit der Entfernung, die du bei der Adresse einträgst. Arbeitswege zählen einmal je Arbeitstag, Familienheimfahrten einmal je Woche.
 
 **So trägst du die Entfernung ein:** Öffne unter **Mehr → Adressen** die Adresse und wähle den Typ **Erste Tätigkeitsstätte** oder **Familienwohnsitz**. Erst dann erscheint das Feld **Entfernung von der Wohnung**. Trage dort die einfache Strecke in vollen Kilometern ein, nicht Hin- und Rückweg.
 
@@ -198,7 +201,7 @@ Alle Daten liegen nur auf deinem Handy. Geht es verloren, sind sie ohne Sicherun
 - **Automatische Sicherung:** **Mehr → Einstellungen → Datensicherung → Automatische Sicherung → Ordner wählen.** Am besten ein Ordner in Google Drive, in Dropbox oder auf einer SD-Karte. Die App sichert dann täglich und behält die letzten 14 Sicherungen (einstellbar). Gab es 7 Tage keine Sicherung oder schlägt sie fehl, meldet sie sich.
 - **Von Hand sichern** legt jederzeit zusätzlich eine Sicherung an.
 - **Cloud:** Getestet mit **Google Drive** und **Dropbox** auf Samsung-Handys mit Android 15. Du brauchst die App des Dienstes und ein Konto dort. In Google Drive lässt sich „Meine Ablage“ selbst nicht wählen; leg darin einen Ordner an, zum Beispiel „Fahrtenbuch“. **OneDrive** lässt kein Speichern aus anderen Apps zu; eine Sicherung aus OneDrive wiederherstellen geht.
-- **Was du dabei weitergibst:** Liegt der Ordner in einer Cloud, lädt die App des Anbieters jede Sicherung auf seine Server. Damit gibst du deine Fahrten mit Orten, Namen und Kilometern an diesen Anbieter weiter, und es gelten seine Bedingungen. Das Hochladen macht die App des Anbieters, nicht das Fahrtenbuch. Schalte deshalb die Verschlüsselung ein: Dann kann der Anbieter den Inhalt nicht lesen.
+- **Was du dabei weitergibst:** Liegt der Ordner in einer Cloud, lädt die App des Anbieters jede Sicherung auf seine Server. Damit gibst du deine Fahrten mit Orten, Namen und Kilometern und deine Belege an diesen Anbieter weiter, und es gelten seine Bedingungen. Das Hochladen macht die App des Anbieters, nicht das Fahrtenbuch. Schalte deshalb die Verschlüsselung ein: Dann kann der Anbieter den Inhalt nicht lesen.
 - **Verschlüsseln:** Schalter **Sicherungen verschlüsseln**, Passwort zweimal eingeben. Die Dateien enden dann auf `.fbsich`. Ohne das Passwort lässt sich eine verschlüsselte Sicherung nicht wiederherstellen. Niemand kann es zurücksetzen.
 - **Wiederherstellen:** **Mehr → Einstellungen → Datensicherung → Wiederherstellen** und die Datei (`.zip` oder `.fbsich`) wählen.
 
@@ -208,7 +211,7 @@ Vor jedem Update legt die App automatisch eine Sicherung an. Beim Update schlie�
 
 Hast du zuerst Probefahrten gemacht und willst jetzt richtig anfangen: **Mehr → Einstellungen → Datensicherung → Neues Fahrtenbuch beginnen**.
 
-- Es entfernt alle Fahrten. Fahrzeuge, Fahrer, Kategorien, Adressen, Einstellungen und Beacon bleiben.
+- Es entfernt alle Fahrten und Belege. Fahrzeuge, Fahrer, Kategorien, Adressen, feste Kosten, Einstellungen und Beacon bleiben.
 - Das geht nur, solange noch kein Monat abgeschlossen ist.
 - Vorher speichert die App eine Sicherung; aus ihr holst du die alten Daten jederzeit zurück.
 - Danach den aktuellen Tachostand eintragen. Er ist der Startpunkt der Kilometerkette.
@@ -282,3 +285,54 @@ Am besten am selben Tag melden. Der Bericht enthält Gerät, App-Version, Einste
 **Ich fahre einen Mietwagen.** Starte die Fahrt von Hand (Abschnitt 4) und leg das Auto unter **Mehr → Fahrzeuge** an. Tauschst du das Auto regelmäßig, etwa im Auto-Abo, nutze **Fahrzeug wechseln** (Abschnitt 11).
 
 **Erkennt das Finanzamt das Fahrtenbuch an?** Ob das Finanzamt ein Fahrtenbuch anerkennt, entscheidet es im Einzelfall. Kläre das bitte vorab mit deiner Steuerberatung. Die App ersetzt keine Steuerberatung, und wir können keine Anerkennung zusagen. Die App hilft dir, ein Fahrtenbuch lückenlos und nachvollziehbar zu führen.
+
+## 15. Belege und Kosten
+
+Unten im Menü unter **Belege** sammelst du die Belege rund ums Auto. Was das Auto kostet, zeigt **Mehr → Statistik → Kosten**. Brauchst du das nicht, schalte es unter **Mehr → Einstellungen → Allgemein → Belege und Kosten** ab. Gespeicherte Belege bleiben erhalten.
+
+**Beleg erfassen:**
+
+1. Tippe auf **Beleg erfassen**.
+2. Tippe auf **Foto** und fotografiere den Beleg. Hast du ihn schon als Bild oder PDF auf dem Handy, tippe auf **Datei**. Ohne Foto geht es auch.
+3. Bei einem Foto zeigt die App einen Rahmen um den Beleg. Passt er, tippe auf **Zuschneiden**. Sonst zieh vorher die Ecken mit dem Finger zurecht. Willst du nichts abschneiden, tippe auf **Ganzes Foto behalten**.
+4. Die App liest den Beleg und füllt aus, was sie sicher erkennt. Prüfe **Betrag**, **Art** und **Datum** und ergänze, was fehlt.
+5. Tippe auf **Speichern**.
+
+**Wie gut klappt das Auslesen?** Bei PDF-Rechnungen meist gut, bei Fotos hängt es vom Bild ab. Lege den Beleg flach auf einen dunklen Tisch, sorge für gutes Licht und fotografiere von oben, so nah wie möglich. Auf dunklem Untergrund findet die App auch den Rahmen am besten. Nach dem Zuschneiden liest sie schräge Fotos deutlich besser. Ist sich die App nicht sicher, lässt sie das Feld leer. Was du selbst eingetragen hast, ändert sie nicht. Auf manchen Handys mit Android 13 oder 14 kann die App PDF nicht lesen; dann trägst du die Werte selbst ein.
+
+**Tanken, AdBlue und Cola auf einem Beleg:** Die App fragt, was zählen soll: **Nur Kraftstoff** oder **Ganzer Beleg**. Den Rest kannst du als eigenen Beleg eintragen, zum Beispiel AdBlue unter **Sonstiges**. Kann die App die Beträge nicht sicher lesen, bleibt das Feld leer und du trägst den Betrag selbst ein.
+
+**„Diese Datei gehört schon zu einem Beleg“:** Du hast dieselbe Datei schon einmal erfasst. Schau in der Liste nach, sonst zählen die Kosten doppelt.
+
+**Laden oder Tanken fehlt in der Auswahl?** Die App zeigt nur, was zum Antrieb deines Autos passt: beim Elektroauto Laden, beim Verbrenner Tanken, beim Plug-in-Hybrid beides. Einen Mietwagen legst du als eigenes Fahrzeug an. Liest die App einen Tankbeleg, obwohl ein Elektroauto gewählt ist, weist sie dich darauf hin. Wähle dann das richtige Fahrzeug, die Liter kommen danach von selbst dazu.
+
+Unter **Weitere Angaben** kannst du eine Notiz und beim Tanken die Liter oder beim Laden die Kilowattstunden (kWh) eintragen.
+
+**Parken oder Maut zu einer Fahrt:** Öffne die Fahrt und tippe dort auf **Beleg erfassen**. Datum und Fahrzeug sind schon ausgefüllt.
+
+**Monatliche Laderechnung:** Wähle die Rechnung über **Datei** aus. Rechnungen von EnBW füllt die App ganz aus, bei anderen Anbietern sucht sie Betrag, Datum und Kilowattstunden. Fehlt der Zeitraum, wähle die Art **Laden** und schalte unter **Weitere Angaben** den Schalter **Rechnung für einen Zeitraum** ein. Trage ein, für welche Tage die Rechnung gilt. Die Kosten zählen am letzten dieser Tage. So landet die Rechnung für November im November, auch wenn sie erst im Dezember kommt.
+
+**Leasing, Versicherung, Steuer:** Tippe auf **Feste Kosten** und dann auf **Feste Kosten eintragen**. Du trägst sie einmal ein, die App zählt sie zu jedem Termin mit. Ändert sich der Betrag, trage beim alten Eintrag ein Ende ein und lege einen neuen an.
+
+**Auswertung:** Tippe auf **Kosten auswerten** oder öffne **Mehr → Statistik → Kosten**. Oben wählst du den Zeitraum. Du siehst die Summe, den Vergleich mit früher, wofür das Geld ausgegeben wurde, die Kosten je Monat und je Kilometer. Bei Laden und Tanken stehen dort auch der Preis je kWh oder Liter und der Verbrauch je 100 km. Dafür muss auf jedem Beleg die Menge eingetragen sein. Genau werden die Zahlen erst, wenn alle Fahrten und Belege des Zeitraums eingetragen sind. Die App teilt die Kosten außerdem nach Kilometern in einen beruflichen und einen übrigen Anteil. Das ist nur eine Orientierung.
+
+**Zählt das zu den Fahrtkosten dazu?** Nein, die App hält beides getrennt. Der Kilometersatz soll gewöhnliche Autokosten wie Strom, Benzin und Versicherung in der Regel schon abdecken. Was du zusätzlich ansetzen kannst, klärst du am besten mit einer Steuerberatung.
+
+**Weitergeben:** Auf der Seite **Belege** unter **Export** speicherst du die Liste als PDF oder Excel. **ZIP mit Belegbildern** enthält zusätzlich alle Fotos und PDF der Belege. Darauf können persönliche Angaben stehen, etwa Teile deiner Kartennummer.
+
+**Speicherplatz sparen:** Die Zeile **Belegdateien** zeigt, wie viel Platz Fotos und PDF in der App brauchen. Du kannst sie in eine ZIP-Datei auslagern:
+
+1. Wähle oben den Zeitraum, zum Beispiel einen Monat, und bei mehreren Autos das Fahrzeug.
+2. Tippe auf die Zeile **Belegdateien** und dann auf **Belegdateien auslagern**.
+3. Tippe auf **Speicherort wählen** und speichere die ZIP-Datei.
+4. Die App prüft, ob alles richtig in der ZIP-Datei liegt. Tippe dann auf **Entfernen**.
+
+Betrag, Datum und Auswertung bleiben in der App. Am Beleg steht, in welcher ZIP-Datei das Foto liegt. Bewahre diese Datei gut auf, am besten zusätzlich auf dem Computer: Geht sie verloren, sind die Fotos weg. Neue Datensicherungen enthalten ausgelagerte Fotos nicht mehr. Die ZIP-Datei ist nicht verschlüsselt.
+
+**Ausgelagerte Fotos zurückholen:** Tippe auf die Zeile **Belegdateien**, dann auf **Aus ZIP-Datei zurückholen**, und wähle die ZIP-Datei aus.
+
+**Falsch eingetragen?** Tippe auf den Beleg und ändere ihn, oder tippe auf **Stornieren** und gib einen Grund an. Stornierte Belege zählen nicht mehr mit. Du siehst sie, wenn du unter der Liste **Stornierte zeigen** einschaltest.
+
+**Wo liegen die Fotos?** Nur in der App. Auch das Auslesen passiert auf deinem Handy, die App schickt nichts davon ins Internet. Wählst du ein Bild aus der Galerie, bleibt es dort zusätzlich liegen. Die Datensicherung enthält die Belege, außer du hast sie ausgelagert. Liegt dein Sicherungsordner in einer Cloud, schalte die Verschlüsselung ein (Abschnitt 9).
+
+Hebe wichtige Belege trotzdem im Original auf. Ob ein Foto reicht, sagt dir deine Steuerberatung.

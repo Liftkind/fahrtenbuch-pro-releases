@@ -307,8 +307,10 @@ Ohne Benachrichtigung prüfen: **Mehr → Über die App → Jetzt prüfen**. Die
 - **Fahrt von Hand:** Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder erkennt die App eine Fahrt nicht, tippe auf der Übersicht oben rechts in der blauen Leiste auf **▶ Start** und bestätige mit **Fahrt starten**. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oben rechts oder mit „Beenden“ in der Benachrichtigung; die App fragt vorher immer nach. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Tachostand:** Wenn die App erinnert (normalerweise einmal pro Woche), den Tachostand eintragen: auf der **Übersicht** den Kilometerstand antippen. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
 - **Menü „Mehr“:** Die Punkte stecken in Abschnitten. Tippe zuerst auf die Überschrift (z. B. **Einstellungen** für die Datensicherung), dann erscheint der Menüpunkt.
-- **Berichte:** Unter **Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
+- **Statistik:** Unter **Mehr → Statistik** siehst du Kilometer, Fahrzeit, häufigste Ziele und Kosten, mit Vergleich zu früher.
+- **Berichte:** Unter **Mehr → Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
 - **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Der Kartenhintergrund kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Ist die Karte grau, ist er ausgeschaltet. Einschalten: **Mehr → Einstellungen → Allgemein → Kartenhintergrund laden**.
+- **Belege und Kosten:** Unten im Menü unter **Belege** fotografierst du Belege fürs Laden, Tanken oder Parken und siehst, was das Auto kostet. Die App liest Betrag, Datum und Menge aus dem Foto oder PDF, du prüfst und speicherst. Brauchst du das nicht, schalte es unter **Mehr → Einstellungen → Allgemein** ab.
 - Fahrten werden nie gelöscht, sondern storniert. Das ist für ein ordnungsgemäßes Fahrtenbuch nötig.
 
 ## 9. Fehler melden
@@ -319,7 +321,7 @@ Fehlt eine Fahrt, ist eine Strecke falsch oder stürzt die App ab:
 2. Zeitraum wählen (z. B. „Heute“) und kurz beschreiben, was passiert ist (Datum, Uhrzeit, was du erwartet hast).
 3. Auf **Erstellen und senden** tippen. Hast du mehrere E-Mail-Programme, fragt die App „Mit welchem E-Mail-Programm senden?“. Dann öffnet sich eine fertige Mail an **support@roadscript.de**, der Bericht hängt als ZIP-Datei an. Prüfe die Mail und tippe auf Senden. Danach steht auf dem Bildschirm, wie es weitergeht; die Adresse lässt sich dort auch kopieren. Ohne E-Mail-Programm hilft der Knopf **Anders teilen**.
 
-Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Adressen, Namen oder Kennzeichen. Kreuzt du **Auswertung mit KI erlauben** an, darf ich den Bericht mit einer KI auswerten (Claude von Anthropic). Damit finde ich Fehler meist schneller. Ohne Haken lese ich ihn nur selbst.
+Orte im Bericht sind standardmäßig unkenntlich gemacht. Der Bericht enthält kein Fahrtenbuch, keine Belege, keine Adressen, Namen oder Kennzeichen. Kreuzt du **Auswertung mit KI erlauben** an, darf ich den Bericht mit einer KI auswerten (Claude von Anthropic). Damit finde ich Fehler meist schneller. Ohne Haken lese ich ihn nur selbst.
 
 Fragen und Rückmeldungen jeder Art gern ebenfalls an support@roadscript.de.
 
