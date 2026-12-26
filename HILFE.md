@@ -37,19 +37,24 @@ Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst
 
 Die rote Karte erscheint auch, wenn die Fahrterkennung selbst ausgeschaltet ist. Dann trägt die App keine Fahrten automatisch ein. Ein Tipp auf **Einschalten** genügt.
 
-**Beacon-Warnung:** Auf der Übersicht und als Benachrichtigung „Beacon prüfen“ meldet die App drei Dinge:
+**Beacon-Warnung:** Auf der Übersicht und als Benachrichtigung „Beacon prüfen“ meldet die App zwei Dinge:
 
-- *Die Batterie des Beacons ist schwach:* Der Beacon meldet weniger als 20 % Batterie. Wechsle sie bald. Nicht jeder Beacon meldet seinen Batteriestand; dann gibt es diese Warnung nicht.
 - *Seit mehr als 3 Tagen nicht gesehen:* Das Handy hat den Beacon 3 Tage lang nicht empfangen. Auf der Übersicht steht dann zum Beispiel „Beacon fehlt seit 6 Tagen“. Vielleicht bist du nicht gefahren, der Beacon liegt nicht mehr im Auto oder seine Batterie ist leer. Bist du in der Zeit gefahren, fehlen diese Fahrten vermutlich. Dann bitte einen Fehler melden (Abschnitt 13).
 - *Beacon mit anderer Adresse:* In der Nähe sendet ein Beacon deine Kennung, aber mit einer anderen Bluetooth-Adresse, und dein eigener war seit über einem Tag nicht zu sehen. Meist hat dein Beacon nach einem Batteriewechsel eine neue Adresse bekommen. Such ihn unter **Mehr → Beacon** neu und ordne ihn zu.
 
-Die App prüft stündlich. Fehlt der Beacon, erinnert sie dich alle 3 Tage daran, bis das Handy ihn wieder sieht. Die anderen Hinweise meldet sie nur einmal. Ist die Erkennung ausgeschaltet, sucht sie den Beacon nicht und warnt auch nicht. Ist alles wieder in Ordnung, verschwindet die Benachrichtigung von selbst.
+**Batterie:** Den Batteriestand des Beacons liest die App noch nicht aus. Ist die Batterie leer, merkst du es an der Warnung „nicht gesehen“. Wechsle sie am besten vorher, wie der Hersteller es empfiehlt.
+
+Die App prüft stündlich. Fehlt der Beacon, erinnert sie dich alle 3 Tage daran, bis das Handy ihn wieder sieht. Den anderen Hinweis meldet sie nur einmal. Ist die Erkennung ausgeschaltet, sucht sie den Beacon nicht und warnt auch nicht. Ist alles wieder in Ordnung, verschwindet die Benachrichtigung von selbst.
 
 **Samsung-Handys** beenden Apps im Hintergrund besonders gern. Trag die App unter **Einstellungen → Akku → Hintergrundnutzungslimits → Nie in den Standby-Modus versetzte Apps** ein und stell unter **Einstellungen → Apps → RoadScript → Akku** „Nicht eingeschränkt“ ein. Die Bezeichnungen weichen je nach One-UI-Version leicht ab.
 
 **Wo das Handy beim Fahren liegt:** Für eine genaue Strecke braucht das Handy Empfang von den GPS-Satelliten. Am besten klappt das in einer Halterung an der Scheibe oder offen auf einer Ablage. Tief in einer Hand- oder Jackentasche, im Handschuhfach oder unter dem Sitz ist der Empfang oft schlecht. Die Fahrt erkennt die App trotzdem, aber auf der Karte fehlen dann Stücke der Strecke (gestrichelte Linie „GPS-Lücke“), und die Kilometer können etwas zu kurz sein. Auch der **Energiesparmodus** des Handys kann GPS einschränken, wenn der Bildschirm aus ist. Schalte ihn beim Fahren möglichst aus.
 
 **Beacon tauschen oder neu kalibrieren:** unter **Mehr → Beacon**.
+
+**„Beacon noch nicht gekoppelt“:** Steht diese Karte unter **Mehr → Beacon**, fehlt der letzte Schritt. Halte das Handy direkt an den Beacon, tippe auf **Koppeln** und bestätige die Frage von Android.
+
+**Kalibrierung meldet „Beacon im Auto nicht empfangen“:** Prüfe, ob der Beacon wirklich im Auto liegt, und tippe auf **Erneut messen**. Hilft das nicht, ist vielleicht die Batterie leer oder der falsche Beacon zugeordnet. Dann tippe auf **Beacon neu suchen** und halte das Handy direkt an den Beacon.
 
 **Kalibrierung warnt „Im Haus war der Beacon stärker als im Auto“:** Dann liegt der Beacon vermutlich nicht im Auto, oder es ist der falsche zugeordnet. Tippe **Beacon neu suchen** und such ihn mit dem Handy direkt am Beacon im Auto.
 

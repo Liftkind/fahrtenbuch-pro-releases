@@ -167,7 +167,7 @@ Der Beacon ist ein kleiner Bluetooth-Sender, etwa so groß wie eine Münze oder 
    - Manche Autos senden selbst ein Bluetooth-Signal, das in der Liste wie ein Beacon aussieht, oft mit einem Namen wie „XPED-…“. Solche Einträge nie antippen, auch wenn dort **stärkster** steht. Dein Beacon ist der Eintrag, der direkt am Handy eine Zahl nah an null hat.
 6. Im Fenster **Beacon zuordnen** dein Fahrzeug wählen und **Zuordnen und koppeln** antippen.
 7. Android fragt, ob die App mit dem Gerät verbunden werden darf: **Zulassen** (oder **Koppeln**).
-8. Es erscheint „Beacon gekoppelt.“. Oben links auf den Pfeil **Zurück** tippen, dann bist du wieder im Assistenten.
+8. Es erscheint „Beacon gekoppelt.“. Steht dort stattdessen die rote Karte „Beacon noch nicht gekoppelt“, halte das Handy direkt an den Beacon und tippe in der Karte auf **Koppeln**. Danach oben links auf den Pfeil **Zurück** tippen, dann bist du wieder im Assistenten.
 9. Jetzt den Beacon **fest in dein Auto legen**, zum Beispiel ins Handschuhfach, nicht in die Sonne. Dort bleibt er immer, auch wenn du nicht fährst. Nicht im Haus und nicht in der Jackentasche lassen. Dann im Assistenten **Weiter**.
 
 Findet die App nichts („Kein Beacon gefunden“): Ist Bluetooth am Handy eingeschaltet? Ist der Beacon eingeschaltet und direkt am Handy? Dann **Erneut suchen**.
@@ -181,11 +181,11 @@ Findet die App nichts („Kein Beacon gefunden“): Ist Bluetooth am Handy einge
 Die App lernt hier, wie stark der Beacon im Auto zu sehen ist und wie stark im Haus. So startet keine Fahrt, nur weil du im Haus nahe am geparkten Auto sitzt.
 
 1. **Kalibrieren** antippen.
-2. Der Beacon liegt schon an seinem festen Platz im Auto (Schritt 3, Punkt 9). Mit dem Handy ins Auto setzen und **Im Auto messen** antippen. 30 Sekunden warten.
+2. Der Beacon liegt schon an seinem festen Platz im Auto (Schritt 3, Punkt 9). Mit dem Handy ins Auto setzen und **Im Auto messen** antippen. 30 Sekunden warten. Während der Messung steht dort „Beacon wird empfangen.“. Kommt am Ende „Beacon im Auto nicht empfangen“, prüfe, ob der Beacon im Auto liegt, und tippe auf **Erneut messen**.
 3. Mit dem Handy ins Haus gehen, an den Platz, der dem Auto am nächsten ist und an dem das Handy oft liegt. **Im Haus messen** antippen und warten.
 4. Die App zeigt jetzt eine Meldung. Lies sie, bevor du weitertippst:
    - „Im Auto lag das Signal meist über … , im Haus meist unter …“ oder „Im Haus war der Beacon nicht zu sehen“: **Alles richtig.** **Übernehmen** antippen, dann **Weiter**.
-   - „Die Werte im Auto und im Haus überschneiden sich“ oder „Im Auto kamen zu wenige Messwerte an“: **Hier stimmt etwas nicht.** Meist ist ein fremder Beacon zugeordnet, oder dein Beacon liegt nicht im Auto. Zurück zu Schritt 3 und den Beacon neu suchen, dabei genau die Punkte 2 bis 5 beachten. Danach neu kalibrieren.
+   - „Die Werte im Auto und im Haus überschneiden sich“: **Hier stimmt etwas nicht.** Meist ist ein fremder Beacon zugeordnet, oder dein Beacon liegt nicht im Auto. Zurück zu Schritt 3 und den Beacon neu suchen, dabei genau die Punkte 2 bis 5 beachten. Danach neu kalibrieren.
 
 Wohnst du so, dass das Auto direkt vor dem Fenster steht, kann die Überschneidung auch mit dem richtigen Beacon vorkommen. Bist du sicher, dass du den richtigen Beacon zugeordnet hast, tippe auf **Übernehmen**. Die Probefahrt (Abschnitt 5, nach Schritt 6) zeigt dann, ob alles stimmt.
 
