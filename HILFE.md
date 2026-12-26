@@ -162,6 +162,22 @@ Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfa
 
 Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn über das Teilen-Menü weiter, zum Beispiel an deine Steuerberatung.
 
+### Entfernung und Pauschalen
+
+Unter **Statistiken** zeigt der Abschnitt „Für die Steuererklärung“ die Entfernungspauschale für Arbeitswege und die Familienheimfahrten (nur Deutschland). Die App rechnet dafür nicht mit den gefahrenen Kilometern, sondern mit der Entfernung, die du bei der Adresse einträgst. Arbeitswege zählen einmal je Arbeitstag, Familienheimfahrten einmal je Woche.
+
+**So trägst du die Entfernung ein:** Öffne unter **Mehr → Adressen** die Adresse und wähle den Typ **Erste Tätigkeitsstätte** oder **Familienwohnsitz**. Erst dann erscheint das Feld **Entfernung von der Wohnung**. Trage dort die einfache Strecke in vollen Kilometern ein, nicht Hin- und Rückweg.
+
+**Welche Strecke zählt?** Die kürzeste Straßenverbindung. Eine längere kannst du nur ansetzen, wenn sie offensichtlich verkehrsgünstiger ist und du sie regelmäßig fährst. Beispiel: Du fährst meist 660 km und nur bei viel Verkehr eine andere Strecke mit 683 km. Dann trägst du 660 km ein. Im Fahrtenbuch stehen trotzdem bei jeder Fahrt die Kilometer, die du wirklich gefahren bist. Ändert sich die Strecke auf Dauer, nutze **Neue Entfernung ab …**.
+
+**„… ohne eindeutige Adresse“:** Du hast mehrere Adressen mit verschiedenen Entfernungen, etwa nach einem Arbeitgeberwechsel, und die App weiß nicht, welche zur Fahrt gehört. Auch abgeschaltete Adressen zählen mit. Öffne die Fahrt, tippe auf **Fahrt bearbeiten** und dann auf das Ortssymbol im Feld **Startort** oder **Zielort**. Wähle dort die richtige Adresse aus; abgeschaltete stehen am Ende mit dem Zusatz „(deaktiviert)“. Den Namen nur einzutippen reicht nicht. Bei Fahrten aus abgeschlossenen Monaten geht das nicht mehr direkt, sondern nur über ein Storno.
+
+**Ich arbeite nur im Homeoffice.** Das häusliche Arbeitszimmer ist nach Auffassung der Finanzverwaltung keine erste Tätigkeitsstätte. Hast du auch sonst keine, ordnest du Fahrten zum Arbeitgeber als **Beruflich** ein, nicht als **Wohnung ↔ Arbeit**. Schau vorher in deinen Arbeitsvertrag: Der Arbeitgeber kann dir trotzdem einen Standort zuordnen. Familienheimfahrten setzen eine doppelte Haushaltsführung voraus, also eine Zweitwohnung am Ort der ersten Tätigkeitsstätte. Sonst sind Fahrten zur Familie in der Regel privat.
+
+**Ich bin selbständig.** Fahrten zu Kunden sind **Beruflich**. Für Fahrten zu deinem eigenen Büro oder Laden außerhalb der Wohnung nimmst du den Fahrttyp **Wohnung ↔ Arbeit** und legst den Ort als **Erste Tätigkeitsstätte** an. Bei einem Firmenwagen oder einem Auto im Betriebsvermögen gelten zusätzliche Regeln, die diese Auswertung nicht berücksichtigt.
+
+Die Auswertung ist eine Hilfe für die Steuererklärung und ersetzt keine Steuerberatung. Kläre im Zweifel vorab, wie deine Fahrten einzuordnen sind.
+
 ## 8. Karte
 
 - In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte. Antippen öffnet sie groß, mit zwei Fingern zoomst du.
