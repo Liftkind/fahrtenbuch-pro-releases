@@ -154,7 +154,7 @@ GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tach
 
 ## 7. Berichte und Export
 
-Einen schnellen Überblick gibt **Mehr → Statistik**. Statistik und Export findest du unter **Mehr** im ersten Abschnitt **Statistik und Export**; tippe darauf, um ihn aufzuklappen. Oben wechselst du zwischen **Fahrten** und **Kosten**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
+Einen schnellen Überblick gibt **Mehr → Statistik**. Statistik und Export findest du unter **Mehr** im ersten Abschnitt **Statistik und Export**; tippe darauf, um ihn aufzuklappen. Hast du „Belege und Kosten“ freigeschaltet, wechselst du oben zwischen **Fahrten** und **Kosten**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
 
 Unter **Vergleich** steht, wie viel du im Zeitraum davor und im Vorjahr gefahren bist. Läuft der Monat noch, vergleicht die App nur bis zum gleichen Tag, also zum Beispiel 1. bis 26. Dezember mit 1. bis 26. November. Weiter unten kannst du die Fahrzeit, die längste Fahrt, die Kilometer je Wochentag und deine häufigsten Ziele aufklappen.
 
@@ -289,6 +289,17 @@ Am besten am selben Tag melden. Der Bericht enthält Gerät, App-Version, Einste
 ## 15. Belege und Kosten
 
 Unten im Menü unter **Belege** sammelst du die Belege rund ums Auto. Was das Auto kostet, zeigt **Mehr → Statistik → Kosten**. Brauchst du das nicht, schalte es unter **Mehr → Einstellungen → Allgemein → Belege und Kosten** ab. Gespeicherte Belege bleiben erhalten.
+
+**Freischalten:** Für diesen Bereich brauchst du einen persönlichen Code. Ohne Code fehlt **Belege** im Menü.
+
+1. Öffne **Mehr → Einstellungen → Allgemein**.
+2. Gehe zu **Belege und Kosten freischalten** und tippe auf **Code eingeben**.
+3. Gib den Code ein. Groß- und Kleinschreibung und Striche sind egal.
+4. Tippe auf **Freischalten**. Unten im Menü erscheint **Belege**.
+
+Die App prüft den Code auf deinem Handy, ohne Internet. Er gilt dauerhaft und steckt in deiner Datensicherung. Auf einem neuen Handy ist der Bereich nach dem Zurückspielen wieder frei.
+
+Hast du schon vor Version 0.27.0 Belege oder feste Kosten eingetragen? Die kannst du auch ohne Code ansehen, ändern, stornieren und exportieren.
 
 **Beleg erfassen:**
 
