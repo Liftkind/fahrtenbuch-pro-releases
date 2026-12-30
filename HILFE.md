@@ -24,7 +24,7 @@ Diese Seite erklärt, wie du mit der App im Alltag arbeitest. Wie du sie install
 
 ## 1. Erste Schritte
 
-Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach fragt die App auf der Seite **Was darf ins Internet?**, welche Funktionen das Internet nutzen dürfen (siehe Abschnitt 14). Dann führt dich ein Assistent in sieben Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung, das Einschalten der Erkennung und eine kurze Probefahrt. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
+Beim ersten Start trägst du Land, Namen und Fahrzeug ein. Danach fragt die App auf der Seite **Was darf ins Internet?**, welche Funktionen das Internet nutzen dürfen (siehe Abschnitt 14). Dann führt dich ein Assistent in sieben Schritten durch Berechtigungen, Akku, Beacon, Kalibrierung, Datensicherung, das Einschalten der Erkennung und eine kurze Probefahrt. Ohne Beacon sind es nur vier Schritte: Berechtigungen, Akku, Beacon (überspringen) und Datensicherung. Jeden Schritt mit den genauen Knöpfen beschreibt die [Anleitung für Tester](ANLEITUNG_TESTER.md), Abschnitte 2 bis 5.
 
 Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst und fragt nach jeder Fahrt per Benachrichtigung, ob sie beruflich oder privat war.
 
@@ -37,6 +37,8 @@ Danach brauchst du die App im Alltag kaum zu öffnen. Sie erkennt Fahrten selbst
 **Große rote Karte:** Ist Bluetooth oder der Standort im Handy ausgeschaltet, kann die App keine Fahrten erkennen. Dann steht auf der Übersicht eine rote Karte. Tippe auf **Einschalten** und schalte Bluetooth oder den Standort ein. Danach verschwindet die Karte von selbst.
 
 Die rote Karte erscheint auch, wenn die Fahrterkennung selbst ausgeschaltet ist. Dann trägt die App keine Fahrten automatisch ein. Ein Tipp auf **Einschalten** genügt.
+
+**Erkennung ausschalten:** Läuft gerade eine erkannte Fahrt, sagt die App dir das vorher. Tippst du auf **Beenden und ausschalten**, wird die Fahrt beendet und gespeichert.
 
 **Beacon-Warnung:** Auf der Übersicht und als Benachrichtigung „Beacon prüfen“ meldet die App zwei Dinge:
 
@@ -98,6 +100,12 @@ Nach jeder Fahrt kommt eine Benachrichtigung mit Kilometern und Strecke. Tippe *
 
 **Korrigieren und stornieren:** Fahrten werden nie gelöscht. Seltene Aktionen wie Stornieren oder Teilen am Zwischenstopp findest du in der Fahrt oben rechts im Menü ⋮. Mehrere Fahrten führst du zusammen, indem du in der Fahrtenliste lange auf eine Fahrt drückst und weitere antippst. Jede Änderung steht mit altem und neuem Wert im Änderungsprotokoll.
 
+**„Fahrt nicht eingetragen“:** Die App hat eine Fahrt erkannt, konnte sie aber nicht eintragen, zum Beispiel weil das Auto schon als zurückgegeben eingetragen ist. Tippe auf die Mitteilung oder auf der Übersicht auf **Eintragen**. Datum, Uhrzeit und Kilometer sind schon ausgefüllt. Wähle das richtige Auto, ergänze die Orte und tippe auf **Speichern**.
+
+**„Fahrt noch nicht gespeichert“:** Die Fahrt geht nicht verloren, die App versucht es von selbst weiter. Bleibt der Hinweis stehen, tippe darauf und melde den Fehler.
+
+**Kategorie löschen:** Steht die Kategorie noch in einer Zeitregel oder bei einer Adresse, sagt die App dir das vorher und entfernt sie dort. Die Zeitregel und die Adresse bleiben.
+
 ### Einordnungsregeln
 
 Die App fragt nacheinander drei Quellen. Die erste, die etwas weiß, gewinnt:
@@ -115,6 +123,7 @@ Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder hat die App eine Fahrt
 - **Jetzt fahren:** Auf der Übersicht oben rechts in der blauen Leiste **▶ Start** antippen und mit **Fahrt starten** bestätigen. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oder mit „Beenden“ in der Benachrichtigung. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
 - **Ohne die App zu öffnen:** mit dem Widget **RoadScript Fahrt** auf dem Startbildschirm oder der Kachel **Fahrt** in den Schnelleinstellungen (Anleitung unten).
 - **Nachtragen:** Eine vergessene Fahrt trägst du im Reiter **Fahrten** mit **Fahrt erfassen** ein. Zeigt der Tachoabgleich fehlende Kilometer, bietet die App dort direkt „Fahrt nachtragen“ an.
+- **„Fahrt schon eingetragen?“:** Steht für das Auto zur selben Zeit schon eine Fahrt im Fahrtenbuch, fragt die App nach. Ist es dieselbe Fahrt, speichere sie nicht noch einmal. Fahrten in der Zukunft nimmt die App nicht an.
 - **Start und Ziel finden:** Tippe in das Feld **Startort** oder **Zielort** ein paar Buchstaben. Darunter erscheinen passende Adressen aus deinem Adressbuch (mit Ortssymbol) und Orte früherer Fahrten. Ein Tipp übernimmt sie. Ist nichts dabei, tippe auf **Online suchen**; dafür brauchst du Internet, und **Adressen über Google ermitteln** muss eingeschaltet sein (**Mehr → Einstellungen → Allgemein**). Am besten klappt es mit Straße und Ort, zum Beispiel „Hauptstraße 5 Heidelberg“. Geschäfte findet die Suche nicht immer. Sieh dann die Anschrift zum Beispiel in deiner Karten-App nach.
 - **Auswahl über das Ortssymbol:** Ein Tipp auf das Symbol im Feld zeigt oben **Aktuelle Position** und darunter alle deine Adressen von A bis Z.
 - **Auch in anderen Adressfeldern:** Legst du unter **Mehr → Adressen** eine neue Adresse an, zeigt die App beim Tippen, ob es sie schon gibt. Ein Tipp öffnet die vorhandene. Bei Wohn- und Firmenanschrift unter **Mehr → Angaben für Berichte** übernimmt ein Tipp die Anschrift.
@@ -151,16 +160,17 @@ GPS misst Strecken nie ganz genau. Deshalb gleichst du regelmäßig mit dem Tach
 - **Verteilen** rechnet die Abweichung anteilig auf die erkannten Fahrten seit dem letzten Abgleich um. Die Kilometerkette schließt dann lückenlos an den Tacho an.
 - Verteilen geht bis 3 % der Strecke dieser Fahrten, mindestens bis 1 km. Größere Abweichungen deuten auf eine fehlende oder doppelte Fahrt hin. Geht Verteilen gerade nicht, steht der Grund direkt unter der Auswahl.
 - Am Monatsende schließt du den Monat unter **Mehr → Export** unter **Monate abschließen** ab. Danach lassen sich die Fahrten dieses Monats nicht mehr ändern, nur noch stornieren und neu erfassen.
+- Lies den Tacho dafür am besten zwischen dem 25. und dem 7. des nächsten Monats ab. Hast du das verpasst, zählt der nächste Stand danach. Auf dem Abschlussbeleg steht dann, wann du abgelesen hast. Hast du das Auto zurückgegeben oder verkauft, zählt der Stand von diesem Tag.
 
 ## 7. Berichte und Export
 
-Einen schnellen Überblick gibt **Mehr → Statistik**. Statistik und Export findest du unter **Mehr** im ersten Abschnitt **Statistik und Export**; tippe darauf, um ihn aufzuklappen. Hast du „Belege und Kosten“ freigeschaltet, wechselst du oben zwischen **Fahrten** und **Kosten**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (grün) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
+Einen schnellen Überblick gibt **Mehr → Statistik**. Statistik und Export findest du unter **Mehr** im ersten Abschnitt **Statistik und Export**; tippe darauf, um ihn aufzuklappen. Hast du „Belege und Kosten“ freigeschaltet, wechselst du oben zwischen **Fahrten** und **Kosten**. Stellst du dort **Jahr** oder **Quartal** ein, zeigt ein Balken je Monat, wie viele Kilometer beruflich (blau), privat (orange) und noch nicht eingeordnet (grau) waren. Ein Tipp auf einen Monat zeigt diesen Monat.
 
 Unter **Vergleich** steht, wie viel du im Zeitraum davor und im Vorjahr gefahren bist. Läuft der Monat noch, vergleicht die App nur bis zum gleichen Tag, also zum Beispiel 1. bis 26. Dezember mit 1. bis 26. November. Weiter unten kannst du die Fahrzeit, die längste Fahrt, die Kilometer je Wochentag und deine häufigsten Ziele aufklappen.
 
-Unter **Mehr → Export** erstellst du PDF, Excel (XLSX) und CSV. Deine Belege exportierst du dort auch, siehe Kapitel „Belege und Kosten“. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Wählbar sind Zeitraum und Fahrzeug, unter **Weitere Optionen** auch Fahrtenart, Kategorien, Fahrer und die Schalter. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Stammdaten → Pauschalen und Sätze**.
+Unter **Mehr → Export** erstellst du PDF, Excel (XLSX) und CSV. Deine Belege exportierst du dort auch, siehe Kapitel „Belege und Kosten“. Das PDF ist zum Ausdrucken und Weitergeben, Excel zum Lesen und Rechnen. CSV ist reiner Text für andere Programme und zur Archivierung. Druckst du doch einmal aus Excel, passen alle Spalten auf eine Seitenbreite (A4 quer). Bei vielen Spalten ist die Schrift dann sehr klein. Wählbar sind Zeitraum und Fahrzeug, unter **Weitere Optionen** auch Fahrtenart, Kategorien, Fahrer und die Schalter. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein. Sätze und Pauschalen für die Kostenberechnung stehen unter **Mehr → Stammdaten → Pauschalen und Sätze**.
 
-Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfassung mit Kilometern und Beträgen je Art und die Tachoabgleiche. Danach folgen die Fahrten, nummeriert und nach Monaten mit Monatssumme. Am Ende steht das Änderungsprotokoll: Zu jeder Fahrt (gleiche Nr.) siehst du, wann was geändert wurde, mit dem Wert vorher und nachher. Den Vermerk „nachträglich geändert“ bekommt eine Fahrt nur, wenn eine schon eingetragene Angabe später anders lautet, etwa Ziel, Zweck oder Kilometer. Das erste Ausfüllen, Bestätigen oder Festschreiben zählt nicht, ebenso wenig alles, was du vor dem Bestätigen korrigierst. Verschiebt eine Korrektur die Kilometerstände der folgenden Fahrten, steht das in einer Zeile wie „Kilometerstand von 4 Fahrten (Nr. 2–5) um +2,0 km verschoben“. Ein Monatsabschluss ist ebenfalls eine Zeile. Wie eine Fahrt entstanden ist, steht in einer Zeile „Erfasst“: etwa „Fahrt · automatisch erkannt · Anschrift ergänzt · bestätigt 18.11.2026 12:10 (+ 2 Tage)“. Ein Storno, ein Tachoabgleich und das Verteilen seiner Differenz sind je eine Zeile. Abfahrt und Ankunft stehen in der Zeitzone der Fahrt. Jeden einzelnen Eintrag mit Prüfsumme findest du in der Protokolldatei (CSV) und im Excel-Blatt. Oben rechts steht auf jeder Seite das RoadScript-Logo. Der Bericht ist A4 hochkant. Fahren mehrere Personen das Auto, steht bei jeder Fahrt ein Kürzel; was es bedeutet, steht auf dem Deckblatt und über der Fahrtentabelle.
+Der PDF-Bericht beginnt mit einem Deckblatt: Fahrzeug, Zeitraum, eine Zusammenfassung mit Kilometern und Beträgen je Art und die Tachoabgleiche. Danach folgen die Fahrten, nummeriert und nach Monaten mit Monatssumme. Am Ende steht das Änderungsprotokoll: Zu jeder Fahrt (gleiche Nr.) siehst du, wann was geändert wurde, mit dem Wert vorher und nachher. Den Vermerk „nachträglich geändert“ bekommt eine Fahrt nur, wenn eine schon eingetragene Angabe später anders lautet, etwa Ziel, Zweck oder Kilometer. Das erste Ausfüllen, Bestätigen oder Festschreiben zählt nicht, ebenso wenig alles, was du vor dem Bestätigen korrigierst. Verschiebt eine Korrektur die Kilometerstände der folgenden Fahrten, steht das in einer Zeile wie „Kilometerstand von 4 Fahrten (Nr. 2–5) um +2,0 km verschoben“. Ein Monatsabschluss ist ebenfalls eine Zeile. Hast du den Tacho für den letzten Monat erst danach abgelesen, etwa im Januar für den Dezember, steht dieser Tachoabgleich trotzdem im Bericht, mit dem Vermerk „schließt 12/2026 ab“. Wie eine Fahrt entstanden ist, steht in einer Zeile „Erfasst“: etwa „Fahrt · automatisch erkannt · Anschrift ergänzt · bestätigt 18.11.2026 12:10 (+ 2 Tage)“. Ein Storno, ein Tachoabgleich und das Verteilen seiner Differenz sind je eine Zeile. Abfahrt und Ankunft stehen in der Zeitzone der Fahrt. Jeden einzelnen Eintrag mit Prüfsumme findest du in der Protokolldatei (CSV) und im Excel-Blatt. Oben rechts steht auf jeder Seite das RoadScript-Logo. Der Bericht ist A4 hochkant. Fahren mehrere Personen das Auto, steht bei jeder Fahrt ein Kürzel; was es bedeutet, steht auf dem Deckblatt und über der Fahrtentabelle.
 
 **Mehrere Fahrzeuge:** Hast du mehr als ein Fahrzeug, etwa nach einem Fahrzeugwechsel, bietet das Feld **Fahrzeug** auch **Alle Fahrzeuge**. Dann entsteht ein Bericht über alle Autos im Zeitraum. Das Deckblatt zeigt eine Tabelle der Fahrzeuge mit Gesamtsumme. Danach kommt jedes Fahrzeug mit seinen Fahrten und seiner eigenen Kilometerkette, die Nummern laufen durch. Fahrzeuge ohne Fahrt im Zeitraum fehlen. In Excel und CSV stehen die Fahrten Fahrzeug für Fahrzeug untereinander. Die **Statistiken** zeigen zuerst das Fahrzeug, das gerade gewählt ist. Die Auswahl **Alle** zeigt alle Fahrzeuge zusammen und zusätzlich die Kilometer je Fahrzeug.
 
@@ -172,7 +182,11 @@ Den fertigen Bericht speicherst du in einem Ordner deiner Wahl oder gibst ihn ü
 
 ### Entfernung und Pauschalen
 
-Unter **Mehr → Statistik** zeigt der Abschnitt „Für die Steuererklärung“ die Entfernungspauschale für Arbeitswege und die Familienheimfahrten (nur Deutschland). Die App rechnet dafür nicht mit den gefahrenen Kilometern, sondern mit der Entfernung, die du bei der Adresse einträgst. Arbeitswege zählen einmal je Arbeitstag, Familienheimfahrten einmal je Woche.
+Unter **Mehr → Statistik** zeigt der Abschnitt „Für die Steuererklärung“ die Entfernungspauschale für Arbeitswege und die Familienheimfahrten (nur Deutschland). Die App rechnet dafür nicht mit den gefahrenen Kilometern, sondern mit der Entfernung, die du bei der Adresse einträgst. Arbeitswege zählen einmal je Arbeitstag, Familienheimfahrten einmal je Woche. Tippe auf das „i“, wenn du wissen willst, welche Tage oder Wochen gemeint sind.
+
+- **Arbeitsweg, nur ein Weg eingetragen:** Fehlt an einem Tag der Hin- oder der Rückweg, zählt die halbe Pauschale. Hast du eine Fahrt vergessen, trage sie nach.
+- **Familienheimfahrt:** Hin- und Rückfahrt zählen zusammen als eine Heimfahrt, auch wenn du erst am Montag oder im neuen Jahr zurückfährst. Sie zählt in dem Monat, in dem die Hinfahrt liegt.
+- **Firmenwagen:** Für Familienheimfahrten mit dem Firmenwagen gibt es keine Pauschale. Deshalb steht dort kein Betrag.
 
 **So trägst du die Entfernung ein:** Öffne unter **Mehr → Adressen** die Adresse und wähle den Typ **Erste Tätigkeitsstätte** oder **Familienwohnsitz**. Erst dann erscheint das Feld **Entfernung von der Wohnung**. Trage dort die einfache Strecke in vollen Kilometern ein, nicht Hin- und Rückweg.
 
@@ -190,7 +204,7 @@ Die Auswertung ist eine Hilfe für die Steuererklärung und ersetzt keine Steuer
 
 - In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte. Antippen öffnet sie groß, mit zwei Fingern zoomst du.
 - Eine graue, gestrichelte Linie heißt „GPS-Lücke“: Dort hatte das Handy keinen guten GPS-Empfang, und die App verbindet die Punkte davor und danach mit einer geraden Linie. Wo das Handy beim Fahren am besten liegt, steht in Abschnitt 2.
-- Das Kartensymbol im Reiter **Fahrten** zeigt alle Fahrten eines Monats.
+- Das Kartensymbol im Reiter **Fahrten** zeigt alle Fahrten eines Monats: beruflich blau, privat orange, Arbeitsweg grün. Dunkelgraue Fahrten hast du noch nicht eingeordnet.
 - Das Kartensymbol unter **Mehr → Adressen** zeigt deine Adressen mit ihrem Radius. Langes Drücken auf die Karte legt eine neue Adresse an.
 - Der Kartenhintergrund kommt von OpenStreetMap und ist aus, bis du ihn einschaltest. Ohne ihn siehst du deine Strecken auf grauem Hintergrund. Einschalten: auf der großen Karte auf **Kartenhintergrund ist aus** tippen und **Einschalten** wählen, oder unter **Mehr → Einstellungen → Allgemein → Kartenhintergrund laden**. Ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast.
 
@@ -226,6 +240,8 @@ Hast du zuerst Probefahrten gemacht und willst jetzt richtig anfangen: **Mehr �
 4. **Zusammenfassung prüfen und speichern.** Sie nennt auch eine Differenz beim Tachostand und ob sie verteilt wird oder offen bleibt. Erst jetzt speichert die App alles auf einmal und wählt das neue Fahrzeug aus.
 
 **Auto verkaufen oder zurückgeben, ohne dass ein neues kommt:** Fahrzeug unter **Mehr → Fahrzeuge** öffnen und **Fahrzeug abschließen** wählen. Das geht nur, wenn ein anderes Fahrzeug in Benutzung bleibt. Ein gekoppelter Beacon wird dem anderen Fahrzeug zugeordnet.
+
+**Auto löschen:** Das geht nur, solange es noch keine Fahrten hat und ein anderes Auto in Benutzung bleibt. Gehört ein Beacon dazu, ordne ihn zuerst unter **Mehr → Beacon** einem anderen Auto zu.
 
 **Was danach gilt:**
 
@@ -280,7 +296,7 @@ Am besten am selben Tag melden. Der Bericht enthält Gerät, App-Version, Einste
 
 **Was heißt „Beginn unsicher“?** Die App hat die Fahrt vermutlich zu spät bemerkt, der Anfang fehlt dann. Öffne die Fahrt und prüfe Abfahrt, Startort und Kilometer.
 
-**Eine Fahrt fehlt.** Sieh im Statusbalken nach, ob die Erkennung grün ist. Trag die Fahrt nach (Abschnitt 4) und melde den Fehler am selben Tag (Abschnitt 13).
+**Eine Fahrt fehlt.** Steht auf der Übersicht „Eine Fahrt ist noch nicht gespeichert“, ist sie nicht verloren: Die App versucht es weiter. Steht dort „Fahrt nicht eingetragen“, tippe auf **Eintragen** und wähle das richtige Auto. Sonst: Sieh im Statusbalken nach, ob die Erkennung grün ist. Trag die Fahrt nach (Abschnitt 4) und melde den Fehler am selben Tag (Abschnitt 13).
 
 **Ich fahre einen Mietwagen.** Starte die Fahrt von Hand (Abschnitt 4) und leg das Auto unter **Mehr → Fahrzeuge** an. Tauschst du das Auto regelmäßig, etwa im Auto-Abo, nutze **Fahrzeug wechseln** (Abschnitt 11).
 

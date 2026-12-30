@@ -88,7 +88,7 @@ Beim ersten Öffnen erscheint die Seite **Fahrtenbuch einrichten**. Plane dafür
    - **Antriebsart:** Benzin, Diesel, Elektro usw. auswählen.
    - **Kilometerstand zu Beginn:** der Stand vom Tacho, nur ganze Kilometer. **Bitte genau eintragen.** Er lässt sich später nicht mehr ändern, sobald die erste Fahrt gespeichert ist.
    - **Fahrzeugmodus:** **Privat** für dein eigenes Auto, mit dem du auch beruflich fährst. **Firma** für einen Firmenwagen mit Fahrtenbuch. Im Zweifel **Privat**.
-   - **Kilometersatz** und **Gültig ab:** sind schon vorausgefüllt. Lass sie so, wenn du nichts anderes weißt.
+   - **Kilometersatz** und **Gültig ab:** sind schon vorausgefüllt, „Gültig ab“ mit dem heutigen Tag. Lass sie so, wenn du nichts anderes weißt. Willst du ältere Fahrten nachtragen, wähle bei „Gültig ab“ den Tag der ersten Fahrt.
 5. Ganz unten auf **Einrichtung abschließen** tippen.
 6. Es erscheint die Seite **Was darf ins Internet?** mit drei Schaltern. Die App funktioniert auch, wenn alles aus ist.
    - **Adressen über Google ermitteln:** Eingeschaltet trägt die App Straße und Ort deiner Fahrten selbst ein. Google bekommt dafür Start und Ziel. Ausgeschaltet trägst du Adressen selbst ein, außer sie stehen in deinem Adressbuch.
@@ -98,7 +98,7 @@ Beim ersten Öffnen erscheint die Seite **Fahrtenbuch einrichten**. Plane dafür
 
 Alles außer dem Kilometerstand zu Beginn kannst du später unter **Mehr** ändern.
 
-Danach öffnet sich der Assistent **Fahrterkennung einrichten**. Er hat 7 Schritte, oben steht „Schritt 1 von 7“ usw. Unten sind immer drei Knöpfe: **Zurück**, **Überspringen** und **Weiter**. Geh die Schritte der Reihe nach durch, die nächsten Abschnitte erklären jeden davon.
+Danach öffnet sich der Assistent **Fahrterkennung einrichten**. Er hat mit Beacon 7 Schritte, ohne Beacon nur 4 (Berechtigungen, Akku, Beacon, Datensicherung). Oben steht, bei welchem Schritt du bist. Die Zahl steigt auf 7, sobald ein Beacon eingerichtet ist. Unten sind immer drei Knöpfe: **Zurück**, **Überspringen** und **Weiter**. Geh die Schritte der Reihe nach durch, die nächsten Abschnitte erklären jeden davon.
 
 Hast du den Assistenten aus Versehen verlassen: Du findest ihn wieder unter **Mehr → Beacon** oder über den Hinweis auf der **Übersicht**.
 
@@ -151,7 +151,7 @@ Zusätzlich gilt auf allen Handys: Die App nicht aus der Liste der zuletzt geöf
 
 Der Beacon ist ein kleiner Bluetooth-Sender, etwa so groß wie eine Münze oder ein Schlüsselanhänger, der dauerhaft im Auto liegt. Merkt das Handy ihn, weiß die App: Du sitzt im Auto, gleich geht eine Fahrt los.
 
-**Du hast keinen Beacon?** Dann unten auf **Überspringen** tippen, ebenso bei Schritt 4. Die App funktioniert trotzdem. Du tippst dann vor jeder Fahrt auf **Start** (siehe Abschnitt 8, „Fahrt von Hand“), den Rest macht sie genauso.
+**Du hast keinen Beacon?** Dann unten auf **Überspringen** tippen. Danach kommt gleich die Datensicherung (unten „Schritt 5“); Kalibrierung, Erkennung und Probefahrt entfallen. Die App funktioniert trotzdem. Du tippst dann vor jeder Fahrt auf **Start** (siehe Abschnitt 8, „Fahrt von Hand“), den Rest macht sie genauso.
 
 **Du hast einen Beacon:**
 
@@ -205,15 +205,14 @@ Meldet Android „Dieser Ordner kann nicht verwendet werden“, bist du im obers
 
 Eine Sicherung im Handyspeicher hilft, wenn die App kaputtgeht, aber nicht, wenn das Handy verloren geht. Wie du zusätzlich in die Cloud oder an dich selbst sicherst, steht in Abschnitt 6.
 
-### Schritt 6: Erkennung einschalten
+### Schritt 6: Erkennung einschalten (nur mit Beacon)
 
 1. **Standard (empfohlen)** ausgewählt lassen.
 2. **Erkennung jetzt einschalten** antippen.
-Ohne Beacon steht hier „Bitte zuerst einen Beacon einrichten.“. Dann einfach **Überspringen**. Fahrten trägst du dann von Hand ein oder startest sie mit **Start**.
 
-### Schritt 7: Probefahrt (mit Beacon, wichtig)
+### Schritt 7: Probefahrt (nur mit Beacon, wichtig)
 
-Diese Seite erinnert dich an die Probefahrt. Fahren kannst du später; tippe einfach weiter. Ohne Beacon brauchst du keine Probefahrt.
+Diese Seite erinnert dich an die Probefahrt. Fahren kannst du später; tippe einfach weiter.
 
 Zum Schluss zeigt die **Zusammenfassung**, was fertig ist. Steht dort ein Schritt als offen, kannst du ihn antippen und nachholen. Die Probefahrt bleibt offen, bis die App eine Fahrt selbst erkannt hat.
 
@@ -301,13 +300,15 @@ Ohne Benachrichtigung prüfen: **Mehr → Über die App → Jetzt prüfen**. Die
 
 - **Handy beim Fahren:** Leg das Handy am besten in eine Halterung oder offen auf eine Ablage, nicht tief in eine Tasche, ins Handschuhfach oder unter den Sitz. Dort hat es oft keinen guten GPS-Empfang. Die Fahrt wird trotzdem erkannt, aber auf der Karte fehlen Stücke (gestrichelte Linie), und die Kilometer können etwas zu kurz sein. Schalte beim Fahren auch den Energiesparmodus des Handys möglichst aus.
 - Nach jeder Fahrt kommt eine Benachrichtigung mit km und Strecke. Tippe „Beruflich“ oder „Privat“, oder öffne die Fahrt zum Ergänzen.
+- **„Fahrt nicht eingetragen“:** Diese Mitteilung kommt, wenn die App eine Fahrt erkannt hat, sie aber nicht eintragen konnte, zum Beispiel weil das Auto schon als zurückgegeben eingetragen ist. Tippe darauf, wähle das richtige Auto, ergänze die Orte und tippe auf **Speichern**.
+- **„Fahrt noch nicht gespeichert“:** Die Fahrt geht nicht verloren, die App versucht es von selbst weiter. Bleibt der Hinweis stehen, tippe darauf und melde den Fehler.
 - Offene Fahrten stehen in der **Prüfliste** (Hinweis auf der Übersicht, „… Einträge prüfen“). Bitte innerhalb weniger Tage einordnen.
 - **Schnell einordnen per Wischen:** In der Fahrtenliste und der Prüfliste eine Fahrt nach rechts wischen = beruflich, nach links = privat. Fehlt danach nichts, ist die Fahrt bestätigt. Vertan? In die andere Richtung wischen. Seltene Aktionen wie Stornieren findest du in der Fahrt oben rechts im Menü ⋮.
 - **Tank- und Ladestopps:** Speichere Tankstellen und Ladesäulen, die du öfter nutzt, als Adresse mit dem Typ „Tank- oder Ladestopp“. Eine Pause dort teilt die Fahrt nicht, sie erscheint als Zwischenstopp „Laden“ bzw. „Tanken“. Hast du eine Fahrt doch in zwei Teilen, kannst du sie in der Fahrtenliste zusammenführen. Hält die Fahrt an einem anderen Ort, fragt die Prüfliste „Halt zum Tanken oder Laden?“. Tippe nur dann auf „Ja“, wenn du dort wirklich getankt oder geladen hast. Warst du einkaufen oder bei einem Termin, tippe „Nein, anderer Halt: getrennt lassen“.
 - **Fahrt von Hand:** Hat das Auto keinen Beacon (Mietwagen, zweites Auto) oder erkennt die App eine Fahrt nicht, tippe auf der Übersicht oben rechts in der blauen Leiste auf **▶ Start** und bestätige mit **Fahrt starten**. Die App zeichnet dann mit GPS auf. Beenden mit **■ Stopp** oben rechts oder mit „Beenden“ in der Benachrichtigung; die App fragt vorher immer nach. Eine von Hand gestartete Fahrt endet nie von selbst; steht das Auto 30 Minuten, erinnert die App.
-- **Tachostand:** Wenn die App erinnert (normalerweise einmal pro Woche), den Tachostand eintragen: auf der **Übersicht** den Kilometerstand antippen. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
+- **Tachostand:** Wenn die App erinnert (normalerweise einmal pro Woche), den Tachostand eintragen: auf der **Übersicht** den Kilometerstand antippen. Hast du mehrere Autos, sagt die Erinnerung, welches dran ist. Kleine Abweichungen (bis 1 %, mindestens 2 km) sind normale Messabweichungen. Mit **Verteilen** rechnet die App sie anteilig auf die erkannten Fahrten seit dem letzten Abgleich um.
 - **Menü „Mehr“:** Die Punkte stecken in Abschnitten. Tippe zuerst auf die Überschrift (z. B. **Einstellungen** für die Datensicherung), dann erscheint der Menüpunkt.
-- **Statistik:** Unter **Mehr → Statistik** siehst du Kilometer, Fahrzeit, häufigste Ziele und Kosten, mit Vergleich zu früher.
+- **Statistik:** Unter **Mehr → Statistik** siehst du Kilometer, Fahrzeit, häufigste Ziele und Kosten, mit Vergleich zu früher. Beruflich ist überall blau, privat orange und der Arbeitsweg grün.
 - **Berichte:** Unter **Mehr → Export** gibt es PDF, Excel und CSV, wählbar nach Zeitraum, Fahrzeug, Kategorien und Fahrern. Name und Anschrift für das Deckblatt trägst du unter **Mehr → Angaben für Berichte** ein.
 - **Karte:** In der Fahrt siehst du die gefahrene Strecke auf einer kleinen Karte (antippen für groß, mit zwei Fingern zoomen). Das Kartensymbol im Reiter „Fahrten“ zeigt alle Fahrten eines Monats, das unter **Mehr → Adressen** deine Adressen mit Radius. Dort legt langes Drücken eine neue Adresse an. Der Kartenhintergrund kommt von OpenStreetMap; ohne Netz siehst du Ausschnitte, die du schon einmal angesehen hast. Ist die Karte grau, ist er ausgeschaltet. Einschalten: **Mehr → Einstellungen → Allgemein → Kartenhintergrund laden**.
 - **Belege und Kosten:** Dafür brauchst du einen persönlichen Code, frag mich danach. Gib ihn unter **Mehr → Einstellungen → Allgemein** bei **Belege und Kosten freischalten** ein. Danach gilt: Unten im Menü unter **Belege** fotografierst du Belege fürs Laden, Tanken oder Parken und siehst, was das Auto kostet. Die App liest Betrag, Datum und Menge aus dem Foto oder PDF, du prüfst und speicherst. Die Liste zum Weitergeben findest du unter **Mehr → Export**, Auswahl **Belege und Kosten**. Brauchst du das nicht, schalte es unter **Mehr → Einstellungen → Allgemein** ab.
